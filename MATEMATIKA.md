@@ -1,2 +1,2 @@
-1. [Zamjena mjesta faktora 20.3.2020.](https://drive.google.com/drive/folders/1toCbgC00CeeDZYOyUglr5bijnIPm4Kub)  
+1. [Zamjena mjesta faktora 20.3.2020.](https://drive.google.com/open?id=1GF1mNG4rpGUTg3HBl2myXkkhXHUZuqdb)  
 2. [Dijeljenje brojeva 23.3.2020.](https://drive.google.com/drive/folders/1toCbgC00CeeDZYOyUglr5bijnIPm4Kub)
