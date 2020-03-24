@@ -1,2 +1,2 @@
 [17.3.2020.DoReMI] (https://www.youtube.com/watch?v=DWWIZlvEfNA)  
-[Praporci](https://www.youtube.com/watch?v=BS2YgN60N5Q) <https://imgur.com/yE6nqU>
+[Praporci](https://drive.google.com/open?id=1mQp6lg0gsxci2QBKYNX-14i77HPHU9_q)
