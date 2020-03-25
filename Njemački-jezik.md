@@ -1,0 +1,1 @@
+[Njemački jezik](https://sites.google.com/view/skola-na-daljinu-deutsch/home/2-razred)
