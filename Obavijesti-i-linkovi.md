@@ -1,4 +1,5 @@
-[Dječji časopisi](https://mozaik-knjiga.hr/casopisi/) 
+[Dječji časopisi](https://mozaik-knjiga.hr/casopisi/)  
+[Smib](https://www.google.com/url?q=https%3A%2F%2Fonline.fliphtml5.com%2Fkzpyj%2Fyqlt%2F%23p%3D3&sa=D&sntz=1&usg=AFQjCNHUBAH9U0mL6uHoWTiGuzSa0yhwdw)
  
 [Zabavni PID](https://wordwall.net/hr/resource/320123/priroda-i-dru%C5%A1tvo/2razred-priroda-i-dru%C5%A1tvo)  
 Sve emisije HRT 3 za 2. razred OŠ možete pogledati na HRTi (https://hrti.hrt.hr/live/tv?channel=40015) platformi ili Youtube (https://www.youtube.com/results?search_query=2.+razred+hrt3)
