@@ -1,4 +1,4 @@
-[Dječji časopisi](https://mozaik-knjiga.hr/casopisi/)  
+[Dječji časopisi: Moj planet i Prvi izbor](https://mozaik-knjiga.hr/casopisi/)  
 [Smib](https://www.google.com/url?q=https%3A%2F%2Fonline.fliphtml5.com%2Fkzpyj%2Fyqlt%2F%23p%3D3&sa=D&sntz=1&usg=AFQjCNHUBAH9U0mL6uHoWTiGuzSa0yhwdw)  
 [Modra lasta](https://www.google.com/url?q=https%3A%2F%2Fonline.fliphtml5.com%2Fkzpyj%2Faery%2F&sa=D&sntz=1&usg=AFQjCNFXJPHhQjx7Z4kyBKhN675DtgDJ5Q)
  
