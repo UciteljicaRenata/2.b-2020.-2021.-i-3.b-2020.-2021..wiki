@@ -2,4 +2,4 @@
 2.[Mladen Kušec: Voda - pjesma 23.3.2020.](https://drive.google.com/open?id=1mx4_9vkz_20FlXo4IcCjknihYiIR0OBv)  
 3.[Nada Iveljić: Tamo žuto, tu crveno 24.3.2020.](https://drive.google.com/open?id=1kDlbp6iF_s4gnUd0C9ZsctzDy9-2SBNT)  
 4.[Anto Gardaš: Vodenica 25.3.2020.](https://drive.google.com/open?id=1NR3uUR2rMFHboq2PGTWy0RpdfTOhgj_i)  
-5.[Izvješće  26.3.2020.](https://drive.google.com/open?id=1jsrOqN1Kh5xWJhz_bClg9_V69DXMuRuC)
+5.[Izvješće  26.3.2020.](https://drive.google.com/open?id=1o1WOJHiApaefC0UXjTfK_Cx8EBKM_55i)
