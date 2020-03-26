@@ -5,4 +5,4 @@
 [Zabavni PID](https://wordwall.net/hr/resource/320123/priroda-i-dru%C5%A1tvo/2razred-priroda-i-dru%C5%A1tvo)  
 Sve emisije HRT 3 za 2. razred OŠ možete pogledati na HRTi (https://hrti.hrt.hr/live/tv?channel=40015) platformi ili Youtube (https://www.youtube.com/results?search_query=2.+razred+hrt3)  
 [Za plesačice i plesače](https://www.youtube.com/watch?v=pl5WHx8QCVk&list=RDpl5WHx8QCVk&start_radio=1&t=142)  
-[U slučaju potrebe možete se javiti i stručnoj službi škole: psihologinja, pedagoginja, logopedinja](http://os-druga-vz.skole.hr/djelatnici/strucna%20sluzba
+U slučaju potrebe možete se javiti i stručnoj službi škole: psihologinja, pedagoginja, logopedinja(http://os-druga-vz.skole.hr/djelatnici/strucna%20sluzba
