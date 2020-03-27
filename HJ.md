@@ -3,4 +3,4 @@
 3.[Nada Iveljić: Tamo žuto, tu crveno 24.3.2020.](https://drive.google.com/open?id=1kDlbp6iF_s4gnUd0C9ZsctzDy9-2SBNT)  
 4.[Anto Gardaš: Vodenica 25.3.2020.](https://drive.google.com/open?id=1NR3uUR2rMFHboq2PGTWy0RpdfTOhgj_i)  
 5.[Izvješće  26.3.2020.](https://drive.google.com/open?id=1o1WOJHiApaefC0UXjTfK_Cx8EBKM_55i)  
-6.[Izvješće - vježba    27.3.2020.](https://drive.google.com/open?id=1fz-yB-ZNGLklhoYFIPLzpNsbEGqAAbOe)
+6.[Izvješće - vježba    27.3.2020.](https://drive.google.com/open?id=11GNVsvDeedYu3-oKnhLidqCjVX_T1gUr)
