@@ -1,4 +1,4 @@
 Sretno svima s Učenjem na daljinu!
 
 
-<https://imgur.com/1IHpXng>
+<https://i.imgur.com/qT3q2jc.jpg>
