@@ -1,8 +1,8 @@
-[Dječji časopisi: Moj planet i Prvi izbor](https://mozaik-knjiga.hr/casopisi/)  
-[Smib](https://www.google.com/url?q=https%3A%2F%2Fonline.fliphtml5.com%2Fkzpyj%2Fyqlt%2F%23p%3D3&sa=D&sntz=1&usg=AFQjCNHUBAH9U0mL6uHoWTiGuzSa0yhwdw)  
-[Modra lasta](https://www.google.com/url?q=https%3A%2F%2Fonline.fliphtml5.com%2Fkzpyj%2Faery%2F&sa=D&sntz=1&usg=AFQjCNFXJPHhQjx7Z4kyBKhN675DtgDJ5Q)
+1. [Dječji časopisi: Moj planet i Prvi izbor](https://mozaik-knjiga.hr/casopisi/)  
+2. [Smib](https://www.google.com/url?q=https%3A%2F%2Fonline.fliphtml5.com%2Fkzpyj%2Fyqlt%2F%23p%3D3&sa=D&sntz=1&usg=AFQjCNHUBAH9U0mL6uHoWTiGuzSa0yhwdw)  
+3. [Modra lasta](https://www.google.com/url?q=https%3A%2F%2Fonline.fliphtml5.com%2Fkzpyj%2Faery%2F&sa=D&sntz=1&usg=AFQjCNFXJPHhQjx7Z4kyBKhN675DtgDJ5Q)
  
-[Zabavni PID](https://wordwall.net/hr/resource/320123/priroda-i-dru%C5%A1tvo/2razred-priroda-i-dru%C5%A1tvo)  
+4. [Zabavni PID](https://wordwall.net/hr/resource/320123/priroda-i-dru%C5%A1tvo/2razred-priroda-i-dru%C5%A1tvo)  
 Sve emisije HRT 3 za 2. razred OŠ možete pogledati na HRTi (https://hrti.hrt.hr/live/tv?channel=40015) platformi ili Youtube (https://www.youtube.com/results?search_query=2.+razred+hrt3)  
-[Za plesačice i plesače](https://www.youtube.com/watch?v=pl5WHx8QCVk&list=RDpl5WHx8QCVk&start_radio=1&t=142)  
+5. [Za plesačice i plesače](https://www.youtube.com/watch?v=pl5WHx8QCVk&list=RDpl5WHx8QCVk&start_radio=1&t=142)  
 U slučaju potrebe možete se javiti i stručnoj službi škole: psihologinja, pedagoginja, logopedinja(http://os-druga-vz.skole.hr/djelatnici/strucna%20sluzba
