@@ -4,4 +4,4 @@
 4.[Anto Gardaš: Vodenica 25.3.2020.](https://drive.google.com/open?id=1NR3uUR2rMFHboq2PGTWy0RpdfTOhgj_i)  
 5.[Izvješće  26.3.2020.](https://drive.google.com/open?id=1o1WOJHiApaefC0UXjTfK_Cx8EBKM_55i)  
 6.[Izvješće - vježba    27.3.2020.](https://drive.google.com/open?id=11GNVsvDeedYu3-oKnhLidqCjVX_T1gUr)  
-7.[Pisanje čestitke i razglednice - 30.3.2020.](https://drive.google.com/open?id=14avoZJDPxe7jUnc6x5dHNI-xSD_dPIgo)
+7.[Pisanje čestitke i razglednice - 30.3.2020.](https://drive.google.com/open?id=1coSCcWyRrfqqv-9jtL1IzssDMwewJc0K)
