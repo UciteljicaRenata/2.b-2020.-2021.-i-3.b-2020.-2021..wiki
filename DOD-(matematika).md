@@ -1,1 +1,3 @@
-[Redni brojevi](https://drive.google.com/open?id=1WYDMLuRLWA566FWs53w2mSvaJvueP7OZ)
+1. [Redni brojevi](https://drive.google.com/open?id=1WYDMLuRLWA566FWs53w2mSvaJvueP7OZ)  
+2. [Zbrajanje i oduzimanje do 100](http://www.antonija-horvatek.from.hr/2-razred/Zbrajanje-i-oduzimanje-brojeva-do-100-Mira-Cuvidic.htm)
+
