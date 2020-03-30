@@ -6,4 +6,5 @@
 Sve emisije HRT 3 za 2. razred OŠ možete pogledati na HRTi (https://hrti.hrt.hr/live/tv?channel=40015) platformi ili Youtube (https://www.youtube.com/results?search_query=2.+razred+hrt3)  
 5. [Za plesačice i plesače](https://www.youtube.com/watch?v=pl5WHx8QCVk&list=RDpl5WHx8QCVk&start_radio=1&t=142)  
   
-6. U slučaju potrebe možete se javiti i stručnoj službi škole: psihologinja, pedagoginja, logopedinja http://os-druga-vz.skole.hr/djelatnici/strucna%20sluzba
+6. U slučaju potrebe možete se javiti i stručnoj službi škole: psihologinja, pedagoginja, logopedinja http://os-druga-vz.skole.hr/djelatnici/strucna%20sluzba  
+7. [Lektira](https://lektire.skole.hr/audio/macak-u-cizmama)
