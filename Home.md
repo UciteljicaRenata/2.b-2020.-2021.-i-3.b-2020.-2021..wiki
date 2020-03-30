@@ -1,1 +1,4 @@
-Welcome to the 2.b wiki!
+Sretno svima s Učenjem na daljinu!
+
+
+![](https://imgur.com/qT3q2jc)
