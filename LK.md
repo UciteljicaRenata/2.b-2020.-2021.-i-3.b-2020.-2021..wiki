@@ -1,1 +1,2 @@
-[24.3.2020. Kontrast crta po karakteru](https://drive.google.com/open?id=1p2oeDTKydI629AyvYHJNF63wOVEQpBiM)
+[24.3.2020. Kontrast crta po karakteru](https://drive.google.com/open?id=1p2oeDTKydI629AyvYHJNF63wOVEQpBiM)  
+[31.3.2020. Poruka o vodama - dizajn, slikanje - tempere](https://drive.google.com/open?id=1DRLxxOLVo3tdL_47MJ3mH0mv88aMcyYR)
