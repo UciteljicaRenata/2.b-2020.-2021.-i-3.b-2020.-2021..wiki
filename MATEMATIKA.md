@@ -7,4 +7,4 @@
 7. [Vježba - zamjena mjesta faktora    30.3.2020.](https://drive.google.com/open?id=1aO79VX61bEPmHAeXplNePYcIKGIg3WOl)  
 8. [Množenje i dijeljenje brojem 10 - 1.4.2020.](https://drive.google.com/open?id=1P0uDj9howiSulzo4FxrSqZGH5v-36fMn)
     https://wordwall.net/hr/resource/1148773/matematika/brzo-br%c5%bee-mno%c5%beenje-i-dijeljenje-sa-2-i-10  
-9. [Množenje i dijeljenje brojem 10 - Vježba - 2.4.2020.](https://drive.google.com/open?id=1nMIzohigAiQOS9_kHPUW-5YrLuXOnHN3)
+9. [Množenje i dijeljenje brojem 10 - Vježba - 2.4.2020.](https://drive.google.com/open?id=1MoR9gvHgc8HxItylCBF3WoO6YNbAMBGb)
