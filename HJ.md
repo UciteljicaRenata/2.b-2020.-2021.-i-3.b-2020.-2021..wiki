@@ -6,4 +6,5 @@
 6.[Izvješće - vježba    27.3.2020.](https://drive.google.com/open?id=11GNVsvDeedYu3-oKnhLidqCjVX_T1gUr)  
 7.[Pisanje čestitke i razglednice - 30.3.2020.](https://drive.google.com/open?id=1coSCcWyRrfqqv-9jtL1IzssDMwewJc0K)  
 8.[Pisanje čestitke i razglednice - vježba - 31.3.2020.](https://drive.google.com/open?id=1wf-MghrY51QjPyYKedFezu33a7VWDc9i)  
-9.[ Medijska kultura - 1.4.2020.](https://drive.google.com/open?id=1E6iIwJm1CGATweakZ0kklOpTjrvLPsNz)
+9.[ Medijska kultura - 1.4.2020.](https://drive.google.com/open?id=1E6iIwJm1CGATweakZ0kklOpTjrvLPsNz)  
+10.[Lektira - Mačak u čizmama - 2.4.2020.](https://drive.google.com/open?id=178FfcSRpB2M1ibNZZ1KDzfOLb3LFC9UO)
