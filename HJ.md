@@ -8,4 +8,5 @@
 8.[Pisanje čestitke i razglednice - vježba - 31.3.2020.](https://drive.google.com/open?id=1wf-MghrY51QjPyYKedFezu33a7VWDc9i)  
 9.[ Medijska kultura - 1.4.2020.](https://drive.google.com/open?id=1E6iIwJm1CGATweakZ0kklOpTjrvLPsNz)  
 10.[Lektira - Mačak u čizmama - 2.4.2020.](https://drive.google.com/open?id=178FfcSRpB2M1ibNZZ1KDzfOLb3LFC9UO)  
-11.[Skupovi ije/je/e/i - 3.4.2020.](https://drive.google.com/open?id=1NHUjxet_KJCURxHjl6aRHZXwImQ2dYXZ)
+11.[Skupovi ije/je/e/i - 3.4.2020.](https://drive.google.com/open?id=1NHUjxet_KJCURxHjl6aRHZXwImQ2dYXZ)  
+12.[Dkupovi ije/je/e/im- 6.4.2020.](https://drive.google.com/open?id=15_avFSIIU9w7Py0MBTBQxciMDN19VABA)  
