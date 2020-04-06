@@ -4,4 +4,4 @@
 
 05.04.2020.- Draga djeco, usli smo Veliki ili Sveti tjedan. Ovaj tjedan pogledajte crtic  Posljednja vecera'. Za zadacu nacrtati dio iz crtica koji vam je bio najzanimljiviji. Svaki dan iznenaditi jednog od ukucana porukom na papiru, lijepom rijeci.  Vama djeco i svima vasima zelim sretan i blagoslovljen Uskrs!(angel)- Učiteljica Sandra
 https://www.youtube.com/watch?v=OljKfIej4u8  
-(https://drive.google.com/open?id=18EFQBcg1Ob_fv_SVRoWUYsl7uLOgM0u5)
+Ovo je smo za one koji to žele: (https://drive.google.com/open?id=18EFQBcg1Ob_fv_SVRoWUYsl7uLOgM0u5)
