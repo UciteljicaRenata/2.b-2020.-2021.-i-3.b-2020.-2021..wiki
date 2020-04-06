@@ -4,4 +4,5 @@
 [26.3.2020.](https://drive.google.com/open?id=1bk-atfm43T_VqfxvV8Df7WQrbugySnDN)  
 [30.3.2020.](https://drive.google.com/open?id=1CsYtdnoqAfoQpdnflk6eJESeAKx7ReL6)  
 [01.04.2020.](https://drive.google.com/open?id=1t8CgbQXThhRFwVwS3K3v4139mbOxHnWd)  
-[02.04.2020.](https://drive.google.com/open?id=1pgIwMrny1KNBkAgKd_d2v-CjG9jAdVzr)
+[02.04.2020.](https://drive.google.com/open?id=1pgIwMrny1KNBkAgKd_d2v-CjG9jAdVzr)  
+[06.04.2020.](https://drive.google.com/open?id=1Z9NZPGEcpDYbvB5TJL0fP3hAAirGs6PD)
