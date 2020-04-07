@@ -8,9 +8,8 @@ Sve emisije HRT 3 za 2. razred OŠ možete pogledati na HRTi (https://hrti.hrt.h
   
 6. U slučaju potrebe možete se javiti i stručnoj službi škole: psihologinja, pedagoginja, logopedinja http://os-druga-vz.skole.hr/djelatnici/strucna%20sluzba  
 7. [Lektira - Mačak u čizmama](https://lektire.skole.hr/audio/macak-u-cizmama) -    https://lektire.skole.hr/audio/macak-u-cizmama
-8. [PSIHOLOGINJA preporuča - 01.04.2020.](https://drive.google.com/open?id=1uyUccJ9XvfeaoLjh_0GmsBTAcL09iX4z    
-https://drive.google.com/open?id=1Lb_FwfoIDUIg0KepwX-RO6AR58lD2kI4  
-https://drive.google.com/open?id=1YOe5GqRhVM_XEJmYh0JtmEyHh6R3i8Jm)  
-9. [Matific](https://youtu.be/tvZaHk41rTM)  
+8. [PSIHOLOGINJA preporuča 1 - 01.04.2020.](https://drive.google.com/open?id=1uyUccJ9XvfeaoLjh_0GmsBTAcL09iX4z)      
+[PSIHOLOGINJA preporuča 2 - 01.04.2020.](drive.google.com/open?id=1Lb_FwfoIDUIg0KepwX-RO6AR58lD2kI4)      
+[PSIHOLOGINJA preporuča 3 - 01.04.2020.](https://drive.google.com/open?id=1YOe5GqRhVM_XEJmYh0JtmEyHh6R3i8Jm) 
  https://www.matific.com/us/en-us/login-page/  
 10. Podsjećam da proljetni praznici traju od petka, 10.04.2020. do Uskrsnog ponedjeljka 13.04.2020. Nastava na daljinu počinje 14.04.2020.
