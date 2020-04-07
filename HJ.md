@@ -10,3 +10,4 @@
 10.[Lektira - Mačak u čizmama - 2.4.2020.](https://drive.google.com/open?id=178FfcSRpB2M1ibNZZ1KDzfOLb3LFC9UO)  
 11.[Skupovi ije/je/e/i - 3.4.2020.](https://drive.google.com/open?id=1NHUjxet_KJCURxHjl6aRHZXwImQ2dYXZ)  
 12.[Skupovi ije/je/e/im- 6.4.2020.](https://drive.google.com/open?id=15_avFSIIU9w7Py0MBTBQxciMDN19VABA)  
+13.[Ponavljanje gradiva ožujka - 7.4.2020.](https://drive.google.com/open?id=1n4Z67TUdkN2q80NGOmn1qiNIn1Xm7YfD)
