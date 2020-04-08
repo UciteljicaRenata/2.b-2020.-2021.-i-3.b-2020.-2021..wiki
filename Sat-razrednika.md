@@ -2,5 +2,6 @@
 2. [Vodene radosti ovise o meni 25.3.2020.](https://drive.google.com/open?id=1bCrX0K9dLdRFXpIU8PXvAppU2LGOPil0)      
 3. [PSIHOLOGINJA preporuča 1 - 01.04.2020.](https://drive.google.com/open?id=1uyUccJ9XvfeaoLjh_0GmsBTAcL09iX4z)      
 [PSIHOLOGINJA preporuča 2 - 01.04.2020.](drive.google.com/open?id=1Lb_FwfoIDUIg0KepwX-RO6AR58lD2kI4)      
-[PSIHOLOGINJA preporuča 3 - 01.04.2020.](https://drive.google.com/open?id=1YOe5GqRhVM_XEJmYh0JtmEyHh6R3i8Jm)   
+[PSIHOLOGINJA preporuča 3 - 01.04.2020.](https://drive.google.com/open?id=1YOe5GqRhVM_XEJmYh0JtmEyHh6R3i8Jm)  
+4. [Zapeli zajedno - slikovnica - 08.04.2020.](https://drive.google.com/open?id=1btavnEdemHp394bWMjkseeCz2VFwdB2J)  
  
