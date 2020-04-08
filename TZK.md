@@ -6,4 +6,5 @@
 [01.04.2020.](https://drive.google.com/open?id=1t8CgbQXThhRFwVwS3K3v4139mbOxHnWd)  
 [02.04.2020.](https://drive.google.com/open?id=1pgIwMrny1KNBkAgKd_d2v-CjG9jAdVzr)  
 [06.04.2020.](https://drive.google.com/open?id=1Z9NZPGEcpDYbvB5TJL0fP3hAAirGs6PD)  
-https://wordwall.net/hr/resource/1025480/tjelesna-i-zdravstvena-kultura
+https://wordwall.net/hr/resource/1025480/tjelesna-i-zdravstvena-kultura  
+[08.04.2020.](https://drive.google.com/open?id=1vSTaCFBhrzPt4cMv7nOJSlyP52C0tgl6)
