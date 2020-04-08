@@ -14,4 +14,5 @@ Sve emisije HRT 3 za 2. razred OŠ možete pogledati na HRTi (https://hrti.hrt.h
 9. [Matific](https://www.matific.com/hr/hr/login-page/)  
 10. Podsjećam da proljetni praznici traju od petka, 10.04.2020. do Uskrsnog ponedjeljka 13.04.2020. Nastava na daljinu počinje 14.04.2020. 
  
-11.[Anketa - 07.04.2020.](http://bit.ly/AnketaRnUcenici)
+11.[Anketa - 07.04.2020.](http://bit.ly/AnketaRnUcenici)  
+12.[Gllugl - virtualna scena](https://gllugl.hr/virtualna-scena/)
