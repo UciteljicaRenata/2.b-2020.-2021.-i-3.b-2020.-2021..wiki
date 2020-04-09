@@ -11,4 +11,5 @@
 11.[Skupovi ije/je/e/i - 3.4.2020.](https://drive.google.com/open?id=1NHUjxet_KJCURxHjl6aRHZXwImQ2dYXZ)  
 12.[Skupovi ije/je/e/im- 6.4.2020.](https://drive.google.com/open?id=15_avFSIIU9w7Py0MBTBQxciMDN19VABA)  
 13.[Ponavljanje gradiva ožujka - 7.4.2020.](https://drive.google.com/open?id=1n4Z67TUdkN2q80NGOmn1qiNIn1Xm7YfD)  
-14.[Ponavljanje gradiva ožujka 2 - 8.4.2020.](https://drive.google.com/open?id=1FlRfeTP4gUVamk9HlcCO35ckgn4CQrfy)
+14.[Ponavljanje gradiva ožujka 2 - 8.4.2020.](https://drive.google.com/open?id=1FlRfeTP4gUVamk9HlcCO35ckgn4CQrfy)  
+15.[Tratinčice - 9.4.2020.](https://drive.google.com/open?id=16FAMcOoTTxO1fi9gx9_bIvL7U0h2ofvr)
