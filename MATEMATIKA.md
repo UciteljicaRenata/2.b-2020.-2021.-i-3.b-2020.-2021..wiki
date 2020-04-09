@@ -11,4 +11,5 @@
 10. [Vježba brojem 10 - 3.4.2020.g](https://drive.google.com/open?id=1GZIJpfeEAVpJ_N3MWgbQKw9OPhFg2-8N)  
 11. [Množenje i dijeljenje brojem 3 - 06.04.2020.](https://drive.google.com/open?id=1eqCLDyJYINqFPuSV8orvjJ7JnRfQuGWr)  
   https://wordwall.net/hr/resource/445281/matematika/mno%C5%BEenje-i-dijeljenje-br-3  
-12. [Vježba - Množenje i dijeljenje brojem 3 - 8.4.2020.](https://drive.google.com/open?id=1LiYZ1DIY-XyYIopsImTYy3oUmsQ_nGya)
+12. [Vježba - Množenje i dijeljenje brojem 3 - 8.4.2020.](https://drive.google.com/open?id=1LiYZ1DIY-XyYIopsImTYy3oUmsQ_nGya)  
+13. [ Vježba brojem 3 - 9.4.2020.](https://drive.google.com/open?id=1CuY_Z6me3l-XxTkEWUYWOK2mNuJXpG3r)
