@@ -16,5 +16,5 @@
 14. [Vježba brojem 3 - 15.4.2020.](https://drive.google.com/open?id=1Xb-V6zE8FaIqgPBm4LXG4d_Ns3j_PbDi)  
 15. [Množenje brojevima 1  i   0  - 16.4.2020.](https://drive.google.com/open?id=1rOyDOQ8tQBjnQfCsDZTva4dInYajTumr) 
  https://wordwall.net/hr/resource/1009625/matematika/brojevi-1-i-0-u-mno%c5%beenju  
-16. [ Vježba - Množenje brojevima 1  i   0 -   17.4.2020.](https://drive.google.com/open?id=1_-S_qsG-FyObTX1nOSHEXYl40PmvT04x)  
-17.[Množenje i dijeljenje brojem 4 - 18.4.2020.](https://drive.google.com/open?id=1wBvAStHcITVcc_ELpHzkvRekZTPAiwTH)
+16. [ Vježba - Množenje brojevima 1  i   0 -   17.4.2020.](https://drive.google.com/open?id=1_-S_qsG-FyObTX1nOSHEXYl40PmvT04x)    
+17. [Množenje i dijeljenje brojem 4 - 18.4.2020.](https://drive.google.com/open?id=1wBvAStHcITVcc_ELpHzkvRekZTPAiwTH)
