@@ -16,4 +16,5 @@
 16. [B.Hribar: Grozno - 14.4.2020.](https://drive.google.com/open?id=1xcXa4tTMg8yO07729Y96dWDzxupDYZ22)  
 16. [N. Iveljić: Jabuka u cvatu - 15.04.2020.](https://drive.google.com/open?id=17CK6a9Is2KcsL5j4oVGczXWKNy1_y2AI)  
 17. [Znatiželjni mrav - 16.4.2020.](https://drive.google.com/open?id=1HVdhXzq105fO539kHrtNPdBgI4zeyTxm)  
-18. [ZOO pitalice - 17.4.2020.](https://drive.google.com/open?id=18hINAg7-VZSRK9Ey5pXHTeEBpJMH5Rbr)
+18. [ZOO pitalice - 17.4.2020.](https://drive.google.com/open?id=18hINAg7-VZSRK9Ey5pXHTeEBpJMH5Rbr)  
+19. [Opis predmeta - 18.4.2020.](https://drive.google.com/open?id=144vpbM5SQkCUudlPDlamtkHiIVT6Agk6)
