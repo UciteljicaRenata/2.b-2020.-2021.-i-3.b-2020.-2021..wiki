@@ -11,4 +11,5 @@ https://wordwall.net/hr/resource/1025480/tjelesna-i-zdravstvena-kultura
 [09.04.2020.](https://drive.google.com/open?id=18zLvJ3FKRD8Zsz4e2Ezf4_h_DZEKZJ4y)  
 [15.04.2020.](https://drive.google.com/open?id=16PtBkT5GgTUgTwOqFD7kjaU8BI5lYJaM)  
 [16.04.2020.](https://drive.google.com/open?id=18smQJbiUaY3MpkSaW_UdSRJKwRyaTPtA)  
-[18.04.2020.](https://drive.google.com/open?id=1qG9r7qrhB88gOLlIuWptR8794lgYH8lm)
+[18.04.2020.](https://drive.google.com/open?id=1qG9r7qrhB88gOLlIuWptR8794lgYH8lm)  
+[20.04.2020.](https://drive.google.com/open?id=1-Dl2nioUZv9f-fQ4NRHboHfOPTefeHCu)
