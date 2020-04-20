@@ -17,4 +17,5 @@ Sve emisije HRT 3 za 2. razred OŠ možete pogledati na HRTi (https://hrti.hrt.h
 11. [Anketa - 07.04.2020.](http://bit.ly/AnketaRnUcenici)  
 12. [Gllugl - virtualna scena](https://gllugl.hr/virtualna-scena/)  
 13. [Ostanite doma i čitajte - knjižničar preporuča!](https://www.ibis-grafika.hr/shop/2020/04/ostanite-doma-i-citajte-knjige-ibis-grafike/?fbclid=IwAR0ODxv9dPKEyfB1jmpdVMEEE5kOljfgJ5IChOEdu0TuVnw3KIFgmPJwQ2w)  
-14. [PREPORUKE O ORGANIZACIJI RADNOGA DANA UČENIKA TIJEKOM ODRŽAVANJA NASTAVE NA DALJINU](https://drive.google.com/open?id=1D_y8aojklpgQ7ebU7qyhpTr4o0b45idS)
+14. [PREPORUKE O ORGANIZACIJI RADNOGA DANA UČENIKA TIJEKOM ODRŽAVANJA NASTAVE NA DALJINU](https://drive.google.com/open?id=1D_y8aojklpgQ7ebU7qyhpTr4o0b45idS)  
+15. [Knjižničar preporuča igru knjigama](https://view.genial.ly/5e9d5cd405a3dd0da4f8e825/learning-experience-challenges-slozi-knjigu)
