@@ -18,4 +18,5 @@
  https://wordwall.net/hr/resource/1009625/matematika/brojevi-1-i-0-u-mno%c5%beenju  
 16. [ Vježba - Množenje brojevima 1  i   0 -   17.4.2020.](https://drive.google.com/open?id=1_-S_qsG-FyObTX1nOSHEXYl40PmvT04x)    
 17. [Množenje i dijeljenje brojem 4 - 18.4.2020.](https://drive.google.com/open?id=1wBvAStHcITVcc_ELpHzkvRekZTPAiwTH)  
-18. [Množenje i dijeljenje brojem 4 - vježba - 20.04.2020.](https://drive.google.com/open?id=1DrpVeXns8z0Wcc5GrU8Qfc1m4iIgY8GX)
+18. [Množenje i dijeljenje brojem 4 - vježba - 20.04.2020.](https://drive.google.com/open?id=1DrpVeXns8z0Wcc5GrU8Qfc1m4iIgY8GX)  
+19.[Množenje i dijeljenje brojem 4 - vježba - 20.04.2020.](https://drive.google.com/open?id=1tAdXnDoglvh2W24ji5LwbIIKe4Ob8r2h)
