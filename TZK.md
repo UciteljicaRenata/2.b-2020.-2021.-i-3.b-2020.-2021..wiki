@@ -14,4 +14,5 @@ https://wordwall.net/hr/resource/1025480/tjelesna-i-zdravstvena-kultura
 [18.04.2020.](https://drive.google.com/open?id=1qG9r7qrhB88gOLlIuWptR8794lgYH8lm)  
 [20.04.2020.](https://drive.google.com/open?id=1-Dl2nioUZv9f-fQ4NRHboHfOPTefeHCu)  
 [22.04.2020.](https://drive.google.com/open?id=1i8WWkyjnz7FwzLDVvzE_uEVGq2-KcjgU)  
-[23.04.2020.](https://drive.google.com/open?id=1lRzNYCQI-mYAVMopbc4zT2pc7fbgHkZF)
+[23.04.2020.](https://drive.google.com/open?id=1lRzNYCQI-mYAVMopbc4zT2pc7fbgHkZF)  
+https://wordwall.net/hr/resource/1071088/tjelesna-i-zdravstvena-kultura/prona%c4%91i-%c5%a1to-vi%c5%a1e-naziva-sportova
