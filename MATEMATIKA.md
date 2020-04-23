@@ -19,4 +19,5 @@
 16. [ Vježba - Množenje brojevima 1  i   0 -   17.4.2020.](https://drive.google.com/open?id=1_-S_qsG-FyObTX1nOSHEXYl40PmvT04x)    
 17. [Množenje i dijeljenje brojem 4 - 18.4.2020.](https://drive.google.com/open?id=1wBvAStHcITVcc_ELpHzkvRekZTPAiwTH)  
 18. [Množenje i dijeljenje brojem 4 - vježba - 20.04.2020.](https://drive.google.com/open?id=1DrpVeXns8z0Wcc5GrU8Qfc1m4iIgY8GX)      
-19. [Množenje i dijeljenje brojem 4 - vježba - 22.04.2020.](https://drive.google.com/open?id=1tAdXnDoglvh2W24ji5LwbIIKe4Ob8r2h)
+19. [Množenje i dijeljenje brojem 4 - vježba - 22.04.2020.](https://drive.google.com/open?id=1tAdXnDoglvh2W24ji5LwbIIKe4Ob8r2h)  
+20. [Množenje i dijeljenje brojem 4 - 23.04.2020.](https://drive.google.com/open?id=1ZOFF3FyUSSxT38oGNNNsHr10sh_vhj_h)
