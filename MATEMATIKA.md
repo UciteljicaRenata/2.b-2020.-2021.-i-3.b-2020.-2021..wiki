@@ -20,4 +20,5 @@
 17. [Množenje i dijeljenje brojem 4 - 18.4.2020.](https://drive.google.com/open?id=1wBvAStHcITVcc_ELpHzkvRekZTPAiwTH)  
 18. [Množenje i dijeljenje brojem 4 - vježba - 20.04.2020.](https://drive.google.com/open?id=1DrpVeXns8z0Wcc5GrU8Qfc1m4iIgY8GX)      
 19. [Množenje i dijeljenje brojem 4 - vježba - 22.04.2020.](https://drive.google.com/open?id=1tAdXnDoglvh2W24ji5LwbIIKe4Ob8r2h)  
-20. [Množenje i dijeljenje brojem 4 - vježba - 23.04.2020.](https://drive.google.com/open?id=1FMF9c9cODl_cOLs7xEop8ZIpCj9Zuz-w)
+20. [Množenje i dijeljenje brojem 4 - vježba - 23.04.2020.](https://drive.google.com/open?id=1FMF9c9cODl_cOLs7xEop8ZIpCj9Zuz-w)  
+21. [Množenje i dijeljenje brojem 4 - vježba - 24.04.2020.](https://drive.google.com/open?id=1aIGGtx7nP71znZDAsmPJPobw5C2MHY5B)
