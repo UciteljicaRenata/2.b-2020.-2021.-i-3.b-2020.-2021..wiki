@@ -21,4 +21,5 @@
 20. [Opis predmeta - vježba - 20.04.2020.](https://drive.google.com/open?id=1IpxSBoSQWQazkbHN1xrVjouR5bbDMMWd)  
 21. [Opis predmeta - vježba - 21.04.2020.](https://drive.google.com/open?id=1lBs_QcNFt35jQyT1ghpm3RTSlsnYy_U7)  
 22. [Izvješćivanje o prošlome događaju - 22. 04.2020.](https://drive.google.com/open?id=1ClFFaRM2zA--bLRlsH6nDTCWSaj8dnhi)  
-23. [Izvješćivanje o prošlome događaju - vježba -23.04.2020](https://drive.google.com/open?id=1YYDFzE8yE30dVZvFSNPjEo1mlziXi38Q)
+23. [Izvješćivanje o prošlome događaju - vježba -23.04.2020](https://drive.google.com/open?id=1YYDFzE8yE30dVZvFSNPjEo1mlziXi38Q)  
+24. [Izvješćivanje o prošlome događaju - vježba -24.04.2020](https://drive.google.com/open?id=17KWkFrBl9XEd6rJBX7x1COKqhzMbbnQ4)
