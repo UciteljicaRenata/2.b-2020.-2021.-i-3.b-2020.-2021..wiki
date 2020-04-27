@@ -2,6 +2,7 @@
 2. [Zbrajanje i oduzimanje do 100](http://www.antonija-horvatek.from.hr/2-razred/Zbrajanje-i-oduzimanje-brojeva-do-100-Mira-Cuvidic.htm)
 3. [Malo za promjenu DOD - HJ 06.4.2020](https://drive.google.com/open?id=1_kRdfrcjYii8aHc4UIYHgqN6ZvoHnGnc)  
 4. [ 18.4.2020.](https://drive.google.com/open?id=1bB-qxbaitTbKl8X-KIPjcweGmqFT4wo9)  
-5. [ 20.04.2020.](https://drive.google.com/open?id=1niOU6WhScBAPEpB15YZ6os39o2Ql-n7d)
+5. [ 20.04.2020.](https://drive.google.com/open?id=1niOU6WhScBAPEpB15YZ6os39o2Ql-n7d)  
+6. [Matific - dodijeljeni zadaci samo učenicima koji pohađaju DOD - 27.04.2020.]
  
 
