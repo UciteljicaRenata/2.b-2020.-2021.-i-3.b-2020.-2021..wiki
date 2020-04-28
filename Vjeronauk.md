@@ -12,3 +12,5 @@ Ovo je smo za one koji to žele: (https://drive.google.com/open?id=18EFQBcg1Ob_f
 14.04.2020. - Djecice, ovaj tjedan si procitajte u udzbeniku str.64 i 65. I u radnoj str.43. Ne morate mi slati, rijesno iz radne. Pozdravi...molite i pjevajte 
 
 20.04.2020. - Dječice, ovaj tjedan  pročitajte 68. str. u udžbeniku i riješite RB 46. str. Ne morate mi ništa poslati. Pozdrav...molite i pjevajte! :) Učiteljica Sandra
+
+28.4.2020. - "Draga djeco, ovaj tjedan pročitajte u udžbeniku 69.str. Zatim u bilježnicu ukratko napišite vi, svoj događaj oprosta. Kada ste se posvađali s prijateljem ili prijateljicom i oprostili si. To mi molim Vas pošaljite. Molite i pjevajte... :)" 
