@@ -7,5 +7,5 @@
 7. [Zaštita i čuvanje okoliša - 17.4.2020.](https://drive.google.com/open?id=1KUj3xvIXYaT8QEaalRVoNdN8ktONRRO6)  
 8. [Dan planeta Zemlja - 21.4.2020.](https://drive.google.com/open?id=1HSa-dY9pEQZNaFTwcEhL93uzBgvCdY4z)  
 9. [Proljeće - 24.4.2020.](https://drive.google.com/open?id=1TPXw8H38cbU_2yAXFdqCvizjcOKZyUoN)  
-10. [Biljke u proljeće - 28.4.2020.]()
+10. [Biljke u proljeće - 28.4.2020.](https://drive.google.com/open?id=1HniRMf1uNrmtJnizf3xYoFzE5cvSnV3P)
   
