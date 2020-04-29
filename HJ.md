@@ -24,4 +24,5 @@
 23. [Izvješćivanje o prošlome događaju - vježba -23.04.2020](https://drive.google.com/open?id=1YYDFzE8yE30dVZvFSNPjEo1mlziXi38Q)  
 24. [Izvješćivanje o prošlome događaju - vježba -24.04.2020](https://drive.google.com/open?id=17KWkFrBl9XEd6rJBX7x1COKqhzMbbnQ4)    
 25. [Nada Zidar - Bogadi: Proljetne slike - 27.04.2020.](https://drive.google.com/open?id=1JI_uaySX49QO2meFMf1GCwATx8m0Q1_K)  
-26. [Imenice - vježba - 28.04.2020.](https://drive.google.com/open?id=1Vqnq3x1Lnv-ZMp3tzSTTkaKII536lTwx)
+26. [Imenice - vježba - 28.04.2020.](https://drive.google.com/open?id=1Vqnq3x1Lnv-ZMp3tzSTTkaKII536lTwx)  
+27. [Saša Veronek Germadnik: Veliki svijete, ekoporuke šalje ti dijete - 29.04.2020.](https://drive.google.com/open?id=1-6MbyvkMeRI7dHOB8VNJm3reXuKQ6Shv)
