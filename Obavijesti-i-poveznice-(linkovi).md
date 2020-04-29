@@ -19,4 +19,5 @@ Sve emisije HRT 3 za 2. razred OŠ možete pogledati na HRTi (https://hrti.hrt.h
 13. [Ostanite doma i čitajte - knjižničar preporuča!](https://www.ibis-grafika.hr/shop/2020/04/ostanite-doma-i-citajte-knjige-ibis-grafike/?fbclid=IwAR0ODxv9dPKEyfB1jmpdVMEEE5kOljfgJ5IChOEdu0TuVnw3KIFgmPJwQ2w)  
 14. [PREPORUKE O ORGANIZACIJI RADNOGA DANA UČENIKA TIJEKOM ODRŽAVANJA NASTAVE NA DALJINU](https://drive.google.com/open?id=1D_y8aojklpgQ7ebU7qyhpTr4o0b45idS)  
 15. [Knjižničar preporuča igru knjigama](https://view.genial.ly/5e9d5cd405a3dd0da4f8e825/learning-experience-challenges-slozi-knjigu)
-16. [Knjiga - samo klikati gore desno strelicu](http://www.childrenslibrary.org/icdl/BookPage?bookid=varnova_00040017&pnum1=1&twoPage=false&route=simple_0_0_0_English_111&size=0&fullscreen=false&lang=Croatian&ilang=English)
+16. [Knjiga - samo klikati gore desno strelicu](http://www.childrenslibrary.org/icdl/BookPage?bookid=varnova_00040017&pnum1=1&twoPage=false&route=simple_0_0_0_English_111&size=0&fullscreen=false&lang=Croatian&ilang=English)  
+17. [Darko indijanac - 29.4.2020. HRT3](https://juhuhu.hrt.hr/gledaj/265/darko-indijanac)
