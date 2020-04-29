@@ -7,5 +7,5 @@
 5. [Jedinstvo čovjeka i prirode - 15.04.2020.](https://drive.google.com/open?id=1HmGdaAh0o5Ga6cJkOIWI5_2SS2XZOr2-)  
 6. [Knjiga je moj najbolji prijatelj i Dan planeta Zemlje - 22.4.2020.](https://drive.google.com/open?id=1fufY0MhlMwautDSnEQvYMaSI6xHs9b69)  
 7. [Sunce nas poziva - 29.04.2020.](https://drive.google.com/open?id=12dMWeBfh7EWNP0a1k-kuXGubtbRuTgDi)    
-8.[Tko i kada uči](https://youtu.be/SqD-UjDY_Yg)  
+8. [Tko i kada uči](https://youtu.be/SqD-UjDY_Yg)  
  
