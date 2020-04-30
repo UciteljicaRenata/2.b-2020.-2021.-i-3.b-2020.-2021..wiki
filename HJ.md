@@ -26,5 +26,5 @@
 25. [Nada Zidar - Bogadi: Proljetne slike - 27.04.2020.](https://drive.google.com/open?id=1JI_uaySX49QO2meFMf1GCwATx8m0Q1_K)  
 26. [Imenice - vježba - 28.04.2020.](https://drive.google.com/open?id=1Vqnq3x1Lnv-ZMp3tzSTTkaKII536lTwx)  
 27. [Saša Veronek Germadnik: Veliki svijete, ekoporuke šalje ti dijete - 29.04.2020.](https://drive.google.com/open?id=1xDbktc6Ta3YqG5SqYVJEYbYXDy8NMqrM)  
-28. [Zvonimir Balog: Dan rada - 30.04.2020.](https://drive.google.com/open?id=1_Mv4Qp1mhGbmoKDyydEXtTY898OJEk7b)  
+28. [Zvonimir Balog: Dan rada - Č 128.str. - 30.04.2020.](https://drive.google.com/open?id=1_Mv4Qp1mhGbmoKDyydEXtTY898OJEk7b)  
  https://drive.google.com/open?id=13S2uFtzUMeJSjeQT1LhR4HqJFKzicnxU
