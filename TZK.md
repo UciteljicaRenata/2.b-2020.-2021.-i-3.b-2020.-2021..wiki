@@ -17,4 +17,5 @@
 [23.04.2020.](https://drive.google.com/open?id=1lRzNYCQI-mYAVMopbc4zT2pc7fbgHkZF)  
 [Pronađi što više sportova](https://wordwall.net/hr/resource/1071088/tjelesna-i-zdravstvena-kultura/prona%c4%91i-%c5%a1to-vi%c5%a1e-naziva-sportova)  
 [27.04.2020.](https://drive.google.com/open?id=1WnG96AP5fGZieOwJdfyKS5Sq2PVRQyBO)  
-[29.04.2020.](https://drive.google.com/open?id=1XqIy20obc9n4yN1QIr5xrfAyL9Np48fI)
+[29.04.2020.](https://drive.google.com/open?id=1XqIy20obc9n4yN1QIr5xrfAyL9Np48fI)  
+[30.4.2020.](https://drive.google.com/open?id=1hry8QYJ_uInMLS-CXBegO_w8jCiw6ya7)
