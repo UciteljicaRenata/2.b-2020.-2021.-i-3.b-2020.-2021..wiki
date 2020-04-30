@@ -22,4 +22,3 @@ Sve emisije HRT 3 za 2. razred OŠ možete pogledati na HRTi (https://hrti.hrt.h
 16. [Knjiga - samo klikati gore desno strelicu](http://www.childrenslibrary.org/icdl/BookPage?bookid=varnova_00040017&pnum1=1&twoPage=false&route=simple_0_0_0_English_111&size=0&fullscreen=false&lang=Croatian&ilang=English)  
 17. [Darko indijanac - 29.4.2020. HRT3](https://juhuhu.hrt.hr/gledaj/265/darko-indijanac)  
 
-https://us02web.zoom.us/j/84092245284?pwd=OXNxd0MwN2FXRkRITTd0bW1mUnIvQT09
