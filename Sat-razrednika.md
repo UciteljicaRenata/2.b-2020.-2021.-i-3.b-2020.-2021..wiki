@@ -9,5 +9,5 @@
 7. [Sunce nas poziva - 29.04.2020.](https://drive.google.com/open?id=12dMWeBfh7EWNP0a1k-kuXGubtbRuTgDi)    
 8. [Tko i kada uči](https://youtu.be/SqD-UjDY_Yg)  
 9. [Plan učenja](https://youtu.be/x_21Uha9c5Q)
-10. [Dopisivanje](https://sites.google.com/d/1FfeC0ImjKWfUxn1aM3OFv2MUptBSND9z/p/1uuQw9eMKpn-M4Ycq2j6KuGuxg4tczS77/edit)  
+10. [Dopisivanje]()  
  
