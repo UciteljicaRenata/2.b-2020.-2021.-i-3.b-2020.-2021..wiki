@@ -25,4 +25,5 @@
 [Vježba brojem 4](https://wordwall.net/hr/embed/079bd4657f8f4b938093f81cfc66559f?themeId=1&templateId=35)  
 22. [Veza množenja i dijeljenja - 27.04.2020.](https://drive.google.com/open?id=13PX7jpUEi1MaImD8iBkwiXSeIHnfHjrp)  
 23. [Veza množenja i dijeljenja - vježba - 29.04.2020.](https://drive.google.com/open?id=12qLxHHQyFBQnLbQiedaPqpEMkVUB8EzJ)  
-24. [Vježba -30.04.2020.](https://drive.google.com/open?id=10WJl3Bt89Q9Ah9z8-vYo2inOr9sM3KjH)
+24. [Vježba -30.04.2020.](https://drive.google.com/open?id=10WJl3Bt89Q9Ah9z8-vYo2inOr9sM3KjH)  
+25. [Parni i neparni brojevi - 04.05.2020.](https://drive.google.com/open?id=15SnmoQztlyT8XXuPKFdE5WNN3XytEghe)
