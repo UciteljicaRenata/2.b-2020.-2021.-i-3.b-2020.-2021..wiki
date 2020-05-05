@@ -27,4 +27,5 @@
 26. [Imenice - vježba - 28.04.2020.](https://drive.google.com/open?id=1Vqnq3x1Lnv-ZMp3tzSTTkaKII536lTwx)  
 27. [Saša Veronek Germadnik: Veliki svijete, ekoporuke šalje ti dijete - 29.04.2020.](https://drive.google.com/open?id=1xDbktc6Ta3YqG5SqYVJEYbYXDy8NMqrM)  
 28. [Zvonimir Balog: Dan rada - Č 128.str. - 30.04.2020.](https://drive.google.com/open?id=15zd47BQnLBf3YWsOxkbYX183srmD9sHM)  
-29. [Pjesma o bojama - 04.05.2020.](https://drive.google.com/open?id=1QmpEkP9QOrxQXVdyB_hfZj0iMz2qOsAt)
+29. [Pjesma o bojama - 04.05.2020.](https://drive.google.com/open?id=1QmpEkP9QOrxQXVdyB_hfZj0iMz2qOsAt)  
+30. [Nada Zidar - Bogadi: Vjetar - 05.05.2020.](https://drive.google.com/open?id=11tRuHAdi41lai2NpGjQDnanb2G1Siy-I)
