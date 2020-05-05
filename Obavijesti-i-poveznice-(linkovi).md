@@ -21,6 +21,9 @@ Sve emisije HRT 3 za 2. razred OŠ možete pogledati na HRTi (https://hrti.hrt.h
 15. [Knjižničar preporuča igru knjigama](https://view.genial.ly/5e9d5cd405a3dd0da4f8e825/learning-experience-challenges-slozi-knjigu)
 16. [Knjiga - samo klikati gore desno strelicu](http://www.childrenslibrary.org/icdl/BookPage?bookid=varnova_00040017&pnum1=1&twoPage=false&route=simple_0_0_0_English_111&size=0&fullscreen=false&lang=Croatian&ilang=English)  
 17. [Darko indijanac - 29.4.2020. HRT3](https://juhuhu.hrt.hr/gledaj/265/darko-indijanac)  
+18. [11.svibnja 2020.](http://os-druga-vz.skole.hr/upload/os-druga-vz/newsattach/956/Upute-vrtici-i-skole-29-4-2020-finalno.pdf)  
+ [Izjava za roditelje](https://drive.google.com/open?id=1bBcZhMUr6ISVU96C3atckKOgjeKFwzk6)  
+ [Izjava roditelja](https://drive.google.com/open?id=1Dg5nSxsx5Ss-YG4rgbDoC4QPHEfS7Lew) 
 
 
  
