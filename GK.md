@@ -4,4 +4,5 @@
 4. [Izgubljeno pile - 7.4.2020.](https://drive.google.com/open?id=19GEfzzwpJc-ZJdEty4Q2A9f2UUvHK7n4)  
 5. [Od drveta do drveta - 14.4.2020.](https://drive.google.com/open?id=1j-g2WewUS9o55G-VzUw5U4QQqBLg8pcC)  
 6. [Došo, došo, Juro je - 21.4.2020.](https://drive.google.com/open?id=1W8lVoBy9fnAKT08AVaU6_mQhhIxxxDC8)  
-7. [Tramavaj, auto, vlak - 28.4.2020.](https://drive.google.com/open?id=1cjJrgeekbcpWpIjEat7Q7Ff9jAg2RDly)
+7. [Tramavaj, auto, vlak - 28.4.2020.](https://drive.google.com/open?id=1cjJrgeekbcpWpIjEat7Q7Ff9jAg2RDly)   
+8. [Ponavljanje - 05.05.2020.](https://drive.google.com/open?id=16GMpLM71XDna9AwrGkQpbwsRDp__lgkc)
