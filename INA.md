@@ -4,4 +4,5 @@
 4. [Sviramo zajedno - Postoji jedan - 07.04.2020.](https://drive.google.com/open?id=1NIJ2Ih5MHlQWQQSUUl0AFwmuJ4V8rw-b)  
 5. [Tempo - brzina izvođenja - 14 4 2020](https://drive.google.com/open?id=1SMCnKNPQIy57kpvqrAIPthXQbi4DSw6W)  
 6. [Izrada Orffovog instrumentarija kod kuće - 21.4.2020.](https://drive.google.com/open?id=1jqz3zkGuy-64-cdSUb22s82-VZ029NJp)  
-7. [Tamburaški orkestar - 28.4.2020.](https://drive.google.com/open?id=1Ue_YTybcOCiWtxQ0StsVtj_ArKTN6MeI)
+7. [Tamburaški orkestar - 28.4.2020.](https://drive.google.com/open?id=1Ue_YTybcOCiWtxQ0StsVtj_ArKTN6MeI)  
+8. [Simfonijski orkestar - 5.5.2020.](https://drive.google.com/open?id=1RwinTpUx5NegPQq4Qtn4oBC0UexYpIT9)
