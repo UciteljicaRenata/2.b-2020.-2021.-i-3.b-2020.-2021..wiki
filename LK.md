@@ -3,4 +3,5 @@
 3. [Pisanica ili cvjetna grančica - 07.04.2020.](https://drive.google.com/open?id=1Dd6Lg--RhIiLzrmC4B5gjr0fAQ5Qu763)  
 4. [Patuljak i div - 14.4.2020.](https://drive.google.com/open?id=1S_tfdXYj8oFBKnaNETuyK3aMKXlFR9GJ)  
 5. [Kontrast (suprotnost): svijetlo - tamno - 21.04.2020](https://drive.google.com/open?id=1GJTkBD72Odq0xwao_JhO4uLRizalAuak)  
-6. [kontrast površine - 28.04.2020.](https://drive.google.com/open?id=1oPD1RlreHWfaFUrYLL8aW_3RMkYIzZqV)
+6. [kontrast površine - 28.04.2020.](https://drive.google.com/open?id=1oPD1RlreHWfaFUrYLL8aW_3RMkYIzZqV)  
+7. [Moja mama - 05.05.2020.](https://drive.google.com/open?id=1JoTxKe27nLD2z1idEW7A8pqQ8_PGr2cL)
