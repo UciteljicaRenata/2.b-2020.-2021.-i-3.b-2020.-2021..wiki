@@ -29,4 +29,6 @@
 28. [Zvonimir Balog: Dan rada - Č 128.str. - 30.04.2020.](https://drive.google.com/open?id=15zd47BQnLBf3YWsOxkbYX183srmD9sHM)  
 29. [Pjesma o bojama - 04.05.2020.](https://drive.google.com/open?id=1QmpEkP9QOrxQXVdyB_hfZj0iMz2qOsAt)  
 30. [Nada Zidar - Bogadi: Vjetar - 05.05.2020.](https://drive.google.com/open?id=11tRuHAdi41lai2NpGjQDnanb2G1Siy-I)  
-31. [Kad moja majka govori - 06.05.2020.](https://drive.google.com/open?id=1C5pVQVc4i24VkZbaJHkNmq-rfyBuV_QC)
+31. [Kad moja majka govori - 06.05.2020.](https://drive.google.com/open?id=1C5pVQVc4i24VkZbaJHkNmq-rfyBuV_QC)  
+
+[Stanari u slonu](https://drive.google.com/open?id=16ov2QBHl596cjnICQLvfTUtCgUNCm_EL)
