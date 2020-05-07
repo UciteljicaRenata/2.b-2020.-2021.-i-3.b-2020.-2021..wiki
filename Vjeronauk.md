@@ -16,4 +16,4 @@ Ovo je smo za one koji to žele: (https://drive.google.com/open?id=18EFQBcg1Ob_f
 ### 28.4.2020. - "Draga djeco, ovaj tjedan pročitajte u udžbeniku 69.str. Zatim u bilježnicu ukratko napišite vi, svoj događaj oprosta. Kada ste se posvađali s prijateljem ili prijateljicom i oprostili si. To mi molim Vas pošaljite. Molite i pjevajte... :)"   
 
 ### 05.05.2020. Dječice, ovaj tjedan pročitajte u udžbeniku na 70.str. i riješite RB 47.str. Ne morate mi ništa poslati. Molite i pjevajte. :)
-[Majčin dan](https://www.youtube.com/watch?v=z_2ugk3RHns)
+07.05.2020. [Majčin dan](https://www.youtube.com/watch?v=z_2ugk3RHns)
