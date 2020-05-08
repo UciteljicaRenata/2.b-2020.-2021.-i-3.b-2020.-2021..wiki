@@ -31,6 +31,6 @@
 30. [Nada Zidar - Bogadi: Vjetar - 05.05.2020.](https://drive.google.com/open?id=11tRuHAdi41lai2NpGjQDnanb2G1Siy-I)  
 31. [Kad moja majka govori - 06.05.2020.](https://drive.google.com/open?id=1C5pVQVc4i24VkZbaJHkNmq-rfyBuV_QC)  
 32. [Iznenađenje za Majčin dan - 07.05.2020.](https://drive.google.com/open?id=1MWiSjc_xNIr1qe9peXqKNV1I1pV1Xum2)  
-33. [Kako se može štedjeti mama - 08.05.2020.](https://drive.google.com/open?id=1qYg5_fqSSrC7xFxOvCrfYPg-Ha-YivOD)  
+33. [Kako se može štedjeti mama - 08.05.2020.](https://drive.google.com/open?id=1JLduNqn1kf22w-8Ji3fMiWEBlJym7SU0)  
 
 [LEKTIRA - Stanari u slonu - 29.05.2020.](https://drive.google.com/open?id=16ov2QBHl596cjnICQLvfTUtCgUNCm_EL)
