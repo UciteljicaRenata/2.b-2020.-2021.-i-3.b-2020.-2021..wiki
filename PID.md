@@ -8,5 +8,6 @@
 8. [Dan planeta Zemlja - 21.4.2020.](https://drive.google.com/open?id=1HSa-dY9pEQZNaFTwcEhL93uzBgvCdY4z)  
 9. [Proljeće - 24.4.2020.](https://drive.google.com/open?id=1TPXw8H38cbU_2yAXFdqCvizjcOKZyUoN)  
 10. [Biljke u proljeće - 28.4.2020.](https://drive.google.com/open?id=1HniRMf1uNrmtJnizf3xYoFzE5cvSnV3P)  
-11. [Životinje u proljeće - 05.05.2020.](https://drive.google.com/open?id=1p507SHChOPkDs_ibNncjSREIR039rsb0)
+11. [Životinje u proljeće - 05.05.2020.](https://drive.google.com/open?id=1p507SHChOPkDs_ibNncjSREIR039rsb0)  
+12. [ljudi i proljeće - 08.05.2020.](https://drive.google.com/open?id=1u3p73mCKq1v7sXTO91i1m66dUv8mc9xC)
   
