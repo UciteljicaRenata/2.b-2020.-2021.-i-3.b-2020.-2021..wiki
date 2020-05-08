@@ -29,4 +29,4 @@
 25. [Parni i neparni brojevi - 04.05.2020.](https://drive.google.com/open?id=15SnmoQztlyT8XXuPKFdE5WNN3XytEghe)  
 26. [Parni i neparni brojevi - vježba - 06.05.2020.](https://drive.google.com/open?id=1fccFT9vuywlNFZhgH8btk-qwrJzkDTvY)    
 27. [Množenje i dijeljenje brojem 5 - 07.05.2020.](https://drive.google.com/open?id=1hbecNTijjoR9lafe6_wKcVIHaRU9Z7x-)  
-28. [Množenje i dijeljenje brojem 5 - vježba - 08.05.2020.](https://drive.google.com/open?id=1zRWniaBbkRN3yOMr_ex5YaDNtHl_sMW5)
+28. [Množenje i dijeljenje brojem 5 - vježba - 08.05.2020.]()
