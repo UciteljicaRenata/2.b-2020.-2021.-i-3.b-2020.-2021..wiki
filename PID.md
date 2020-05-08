@@ -9,5 +9,5 @@
 9. [Proljeće - 24.4.2020.](https://drive.google.com/open?id=1TPXw8H38cbU_2yAXFdqCvizjcOKZyUoN)  
 10. [Biljke u proljeće - 28.4.2020.](https://drive.google.com/open?id=1HniRMf1uNrmtJnizf3xYoFzE5cvSnV3P)  
 11. [Životinje u proljeće - 05.05.2020.](https://drive.google.com/open?id=1p507SHChOPkDs_ibNncjSREIR039rsb0)  
-12. [ljudi i proljeće - 08.05.2020.](https://drive.google.com/open?id=1qkEAyTq0Kq67gdfH6VD1U_0CFXlELDq3)
+12. [Ljudi i proljeće - 08.05.2020.](https://drive.google.com/open?id=1qkEAyTq0Kq67gdfH6VD1U_0CFXlELDq3)
   
