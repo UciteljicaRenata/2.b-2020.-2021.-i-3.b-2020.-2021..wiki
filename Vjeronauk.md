@@ -17,4 +17,4 @@ Ovo je smo za one koji to žele: (https://drive.google.com/open?id=18EFQBcg1Ob_f
 
 ### 05.05.2020. Dječice, ovaj tjedan pročitajte u udžbeniku na 70.str. i riješite RB 47.str. Ne morate mi ništa poslati. Molite i pjevajte. :)
 ### 11.05.2020. [Majčin dan](https://www.youtube.com/watch?v=z_2ugk3RHns)  
-### 13.05.2020. - Draga djeco, u nedjelju je bio Majcin dan. Koji je za nas uvijek vazan, svaki dan. Ovaj tjedan procitajte si str.73. U biljeznicu nacrtajte najljepsi cvijet, u svaku laticu napisite poruku mami. Kad ste gotovi predajte mami na potpis uz veliki zagrljaj. Taj cvijet mi nemorate poslati. Molite i pjevajte.. :)
+### 13.05.2020. - Draga djeco, u nedjelju je bio Majcin dan. Koji je za nas uvijek vazan, svaki dan. Ovaj tjedan procitajte si str.73. U biljeznicu nacrtajte najljepsi cvijet, u svaku laticu napisite poruku mami. Kad ste gotovi predajte mami na potpis uz veliki zagrljaj. Taj cvijet mi nemorate poslati. Molite i pjevajte.. ☺ 🙏
