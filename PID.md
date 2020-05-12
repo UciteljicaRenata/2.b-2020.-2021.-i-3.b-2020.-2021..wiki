@@ -11,4 +11,5 @@
 11. [Životinje u proljeće - 05.05.2020.](https://drive.google.com/open?id=1p507SHChOPkDs_ibNncjSREIR039rsb0)  
 12. [Ljudi i proljeće - 08.05.2020.](https://drive.google.com/open?id=1qkEAyTq0Kq67gdfH6VD1U_0CFXlELDq3)  
 13. [Proljeće u zavičaju - 12.05.2020.](https://drive.google.com/open?id=15j2WBFKoYiOSqXz-Qij0zeImVjMJ8rS-)
+[Umna mapa - za lakše učenje - rok 22.05.2020.](https://drive.google.com/open?id=1Q39Z0SISh16Cs3AhAYlEMJPskMILBlVG)
   
