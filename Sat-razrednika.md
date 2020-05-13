@@ -10,7 +10,8 @@
 8. [Tko i kada uči](https://youtu.be/SqD-UjDY_Yg)  
 9. [Plan učenja](https://youtu.be/x_21Uha9c5Q)  
 10. [Dopisivanje](http://linoit.com/users/RenataMN/canvases/II.B)   
-11. [Majčin dan - 06.05.2020.](https://drive.google.com/open?id=17cu-zyWTAuF5Wi5nGbsm-4q3g9zBnnzA)
+11. [Majčin dan - 06.05.2020.](https://drive.google.com/open?id=17cu-zyWTAuF5Wi5nGbsm-4q3g9zBnnzA)  
+12. [Moja putovanje u nepoznato - 13.05.2020.](https://drive.google.com/open?id=1FbKvghYJfH8Bi4_RQXG_QSGamWiU4NTt)
 
  
  
