@@ -26,5 +26,5 @@ Sve emisije HRT 3 za 2. razred OŠ možete pogledati na HRTi (https://hrti.hrt.h
  [Izjava roditelja](https://drive.google.com/open?id=1Dg5nSxsx5Ss-YG4rgbDoC4QPHEfS7Lew) 
 
 
- 
+ [ZOOM](https://us02web.zoom.us/j/9247683605?pwd=MmNIa1dLZjY0cHdvUWtJMW5WRE82dz09)
 
