@@ -34,6 +34,7 @@
 33. [Kako se može štedjeti mama - 08.05.2020.](https://drive.google.com/open?id=1JLduNqn1kf22w-8Ji3fMiWEBlJym7SU0)  
 34. [Ponavljanje sadržaja travnja - 11.05.2020.](https://drive.google.com/open?id=1qdNuHvSzoCiA4pLxXP_O6ZRnXx-bYyXV)  
 35. [Ponavljanja sadržaja travnja - RB - 12.05.2020.](https://drive.google.com/open?id=12_P-ZG6jrTU0qUF3wIaxrBDNf3Q9h_OX)  
-36. [Ponavljanje sadržaja travnja - opis predmeta - 13.05.2020.](https://drive.google.com/open?id=1P2PCFMtLbC1JCrrmohnIL4lrvB0KzlL2)
+36. [Ponavljanje sadržaja travnja - opis predmeta - 13.05.2020.](https://drive.google.com/open?id=1P2PCFMtLbC1JCrrmohnIL4lrvB0KzlL2)  
+37. [Dva miša - 14.05.2020.](https://drive.google.com/open?id=1zAGgI9z5TjeHKp3qdJy52I3PlnnfmGGQ)
 
 [LEKTIRA - Stanari u slonu - 29.05.2020.](https://drive.google.com/open?id=16ov2QBHl596cjnICQLvfTUtCgUNCm_EL)
