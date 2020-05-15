@@ -33,4 +33,4 @@
 29. [Tablica množenja - 11.05.2020.](https://drive.google.com/open?id=1FkJgAhV1y-cnZGHlryltwEii5M4vY1mR)  
 30. [Množenje i dijeljenje brojem 5 - vježba - 13.05.2020.](https://drive.google.com/open?id=1AeLDWN14m3gYA1Yp6LfPj8wUK9k7lW7-)  
 31. [Množenje i dijeljenje brojem 6 - 14.05.2020.](https://drive.google.com/open?id=17sI-xKfZtlBF5Sl-VxBo1Mj3t-bFnzG0)  
-32. [Množenje i dijeljenje brojem 6 - 15.05.2020.](https://drive.google.com/open?id=1NXV356TVKFYlUy-gIlV7Javnl5ncwNNJ)
+32. [Množenje i dijeljenje brojem 6 - 15.05.2020.](https://drive.google.com/open?id=1LOp8rVfNe1lfh6wJ5czPH4OURLhvMepL)
