@@ -36,6 +36,7 @@
 35. [Ponavljanja sadržaja travnja - RB - 12.05.2020.](https://drive.google.com/open?id=12_P-ZG6jrTU0qUF3wIaxrBDNf3Q9h_OX)  
 36. [Ponavljanje sadržaja travnja - opis predmeta - 13.05.2020.](https://drive.google.com/open?id=1P2PCFMtLbC1JCrrmohnIL4lrvB0KzlL2)  
 37. [Dva miša - 14.05.2020.](https://drive.google.com/open?id=1zAGgI9z5TjeHKp3qdJy52I3PlnnfmGGQ)  
-38. [BAJKA - VJEŽBA - 15.5.2020.](https://drive.google.com/open?id=1fA6GwCWZfBAQ2TVC8Vs2yCbNsQSyYqMS)
+38. [BAJKA - VJEŽBA - 15.5.2020.](https://drive.google.com/open?id=1fA6GwCWZfBAQ2TVC8Vs2yCbNsQSyYqMS)  
+39. [Stvaralačko pisanje - sastavak - 18.05.20202.](https://drive.google.com/open?id=1xbO9YGFZR7hkGxipr-OQBb6d7SLFAnbK)
 
 [LEKTIRA - Stanari u slonu - 29.05.2020.](https://drive.google.com/open?id=16ov2QBHl596cjnICQLvfTUtCgUNCm_EL)
