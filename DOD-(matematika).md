@@ -5,6 +5,7 @@
 5. [ 20.04.2020.](https://drive.google.com/open?id=1niOU6WhScBAPEpB15YZ6os39o2Ql-n7d)  
 6. Matific - dodijeljeni zadaci samo učenicima koji pohađaju DOD - 27.04.2020.  
 7. Matific - dodijeljeni zadaci samo učenicima koji pohađaju DOD - 04.05.2020.  
-8. [Zadaci zadani riječima - 11.05.2020.](https://wordwall.net/hr/resource/1060966/matematika/zadaci-zadani-rije%c4%8dima)
+8. [Zadaci zadani riječima - 11.05.2020.](https://wordwall.net/hr/resource/1060966/matematika/zadaci-zadani-rije%c4%8dima)  
+9. [Tablica množenja, Glavni i redni brojevi - 18.05.2020.](https://drive.google.com/open?id=1QVTD98UMFY1qDMooLa8GrSPvwMFQdioA)
  
 
