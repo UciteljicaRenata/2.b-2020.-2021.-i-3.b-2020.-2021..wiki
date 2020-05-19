@@ -5,4 +5,5 @@
 5. [Kontrast (suprotnost): svijetlo - tamno - 21.04.2020](https://drive.google.com/open?id=1GJTkBD72Odq0xwao_JhO4uLRizalAuak)  
 6. [kontrast površine - 28.04.2020.](https://drive.google.com/open?id=1oPD1RlreHWfaFUrYLL8aW_3RMkYIzZqV)  
 7. [Moja mama - 05.05.2020.](https://drive.google.com/open?id=1JoTxKe27nLD2z1idEW7A8pqQ8_PGr2cL)  
-8. [Vaza - 12.05.2020.](https://drive.google.com/open?id=1qWxmZ-RiMzkF2UfEFo0fFkyw6URMt8L_)
+8. [Vaza - 12.05.2020.](https://drive.google.com/open?id=1qWxmZ-RiMzkF2UfEFo0fFkyw6URMt8L_)  
+9. [Autobus - 19.05.2020.](https://drive.google.com/open?id=1cWoQD0zMzbTr9R4sIXykye2-A6KdDZng)
