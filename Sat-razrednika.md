@@ -11,7 +11,8 @@
 9. [Plan učenja](https://youtu.be/x_21Uha9c5Q)  
 10. [Dopisivanje](http://linoit.com/users/RenataMN/canvases/II.B)   
 11. [Majčin dan - 06.05.2020.](https://drive.google.com/open?id=17cu-zyWTAuF5Wi5nGbsm-4q3g9zBnnzA)  
-12. [Moje putovanje u nepoznato - 13.05.2020.](https://drive.google.com/open?id=1FbKvghYJfH8Bi4_RQXG_QSGamWiU4NTt)
+12. [Moje putovanje u nepoznato - 13.05.2020.](https://drive.google.com/open?id=1FbKvghYJfH8Bi4_RQXG_QSGamWiU4NTt)  
+13. [Svi smo mi dio prirode - 20.05.2020.](https://drive.google.com/open?id=15qpug9enJTB9GyUTz6vPZo1-n5C3yNA8)
 
  
  
