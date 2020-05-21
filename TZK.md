@@ -26,4 +26,5 @@
 [13.05.2020.](https://drive.google.com/open?id=1qYr6A71rMSm_ykJA8TSz9ErqU7eU4eIC)  
 [14.05.2020.](https://drive.google.com/open?id=18TwVpXQTDxj1JqVF4-RorJF3RXyzThC4)  
 [18.05.2020.](https://drive.google.com/open?id=1DbMELzJusi0yvDcjvAA7WAcGVsWTKs3X)  
-[20.05.2020.](https://drive.google.com/open?id=1u9zAPkTboxjFk20MO22TTVgMZYhpsJA6)
+[20.05.2020.](https://drive.google.com/open?id=1u9zAPkTboxjFk20MO22TTVgMZYhpsJA6)  
+[21.05.2020.](https://drive.google.com/open?id=1tS-gqbYx1Qf_OggqsbB-R9az_MEEjW_y)
