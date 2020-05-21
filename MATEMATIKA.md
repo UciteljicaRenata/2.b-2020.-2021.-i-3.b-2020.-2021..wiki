@@ -35,4 +35,5 @@
 31. [Množenje i dijeljenje brojem 6 - 14.05.2020.](https://drive.google.com/open?id=17sI-xKfZtlBF5Sl-VxBo1Mj3t-bFnzG0)  
 32. [Množenje i dijeljenje brojem 6 - 15.05.2020.](https://drive.google.com/open?id=1Le_MPdS6mjNAACwaKvMiKdC9ZOkVlrhy)  
 33. [Množenje i dijeljenje brojem 6 - vježba - 18.05.2020.](https://drive.google.com/open?id=1EOLrvG7hbzrr3WIlq_xEingxORpjnRtU)  
-34. [Množenje i dijeljenje brojem 6 - RB - 20.05.2020.](https://drive.google.com/open?id=1gfCVgdvj-Kw5nqPu9wN1K9qnI6zTwkf7)
+34. [Množenje i dijeljenje brojem 6 - RB - 20.05.2020.](https://drive.google.com/open?id=1gfCVgdvj-Kw5nqPu9wN1K9qnI6zTwkf7)  
+35. [Dijeljenje brojem 1; Nula kao djeljenik - 21.05.2020.](https://drive.google.com/open?id=1xy8pyqkBGnsslE4PytWzdJYuJi-PP83O)
