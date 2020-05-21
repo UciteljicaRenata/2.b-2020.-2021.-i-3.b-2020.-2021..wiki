@@ -39,6 +39,7 @@
 38. [BAJKA - VJEŽBA - 15.5.2020.](https://drive.google.com/open?id=1fA6GwCWZfBAQ2TVC8Vs2yCbNsQSyYqMS)  
 39. [Stvaralačko pisanje - sastavak - 18.05.20202.](https://drive.google.com/open?id=1xbO9YGFZR7hkGxipr-OQBb6d7SLFAnbK)  
 40. [Stvaralačko pisanje - vježba - 19.05.2020.](https://drive.google.com/open?id=1X0MPxZKeSkXOgdSY80X86ZGqiCyfEtur)  
-41. [Stvaralačko pisanje - RB - 02.05.2020.](https://drive.google.com/open?id=1iT_ZE19Bg6Audip89woUAKweAyRNgvz_)
+41. [Stvaralačko pisanje - RB - 20.05.2020.](https://drive.google.com/open?id=1iT_ZE19Bg6Audip89woUAKweAyRNgvz_)  
+42. [Budimo svjetionici - 21.05.2020.](https://drive.google.com/open?id=17fWeENVMwTT-cX8dqPGyRTqz4dIa-0ik)
 
 [LEKTIRA - Stanari u slonu - 29.05.2020.](https://drive.google.com/open?id=16ov2QBHl596cjnICQLvfTUtCgUNCm_EL)
