@@ -41,6 +41,6 @@
 40. [Stvaralačko pisanje - vježba - 19.05.2020.](https://drive.google.com/open?id=1X0MPxZKeSkXOgdSY80X86ZGqiCyfEtur)  
 41. [Stvaralačko pisanje - RB - 20.05.2020.](https://drive.google.com/open?id=1iT_ZE19Bg6Audip89woUAKweAyRNgvz_)  
 42. [Budimo svjetionici - 21.05.2020.](https://drive.google.com/open?id=17fWeENVMwTT-cX8dqPGyRTqz4dIa-0ik)  
-43. [Sreća - 22.05.2020.](https://drive.google.com/open?id=1PAHC8rJnv1CAIC_nb81P0X3IJUhgR-Q1)
+43. [Sreća - 22.05.2020.](https://drive.google.com/open?id=1_IIQSwb9aR7lw27A7OhbnzLjO6uU_d0b)
 
 [LEKTIRA - Stanari u slonu - 29.05.2020.](https://drive.google.com/open?id=16ov2QBHl596cjnICQLvfTUtCgUNCm_EL)
