@@ -23,7 +23,9 @@ Sve emisije HRT 3 za 2. razred OŠ možete pogledati na HRTi (https://hrti.hrt.h
 17. [Darko indijanac - 29.4.2020. HRT3](https://juhuhu.hrt.hr/gledaj/265/darko-indijanac)  
 18. [11.svibnja 2020.](http://os-druga-vz.skole.hr/upload/os-druga-vz/newsattach/956/Upute-vrtici-i-skole-29-4-2020-finalno.pdf)  
  [Izjava za roditelje](https://drive.google.com/open?id=1bBcZhMUr6ISVU96C3atckKOgjeKFwzk6)  
- [Izjava roditelja](https://drive.google.com/open?id=1Dg5nSxsx5Ss-YG4rgbDoC4QPHEfS7Lew) 
+ [Izjava roditelja](https://drive.google.com/open?id=1Dg5nSxsx5Ss-YG4rgbDoC4QPHEfS7Lew)
+
+19. [25.svibnja 2020.](https://drive.google.com/open?id=1T9nwh2cCSq1qxj-ChtdicGrPGTm_73H7) 
 
 
  
