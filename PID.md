@@ -13,6 +13,7 @@
 13. [Proljeće u zavičaju - 12.05.2020.](https://drive.google.com/open?id=15j2WBFKoYiOSqXz-Qij0zeImVjMJ8rS-)  
 14. [Prometni znakovi - 15.5.2020.](https://drive.google.com/open?id=1gTsiZuorbztPEqtaFqD74rufXok29eL6)  
 15. [Putujemo autobusom - 19.05.2020.](https://drive.google.com/open?id=1YTkPEcauCpRkuWBfQMiB0QQXiSYI7B5N)  
+16. [Putujemo vlakom - 22.05.2020.](https://drive.google.com/open?id=1QOJ-0V1-SqV6j7B0JwqNc-t-i6LqKwAv)  
 
 [Umna mapa - za lakše učenje - rok 22.05.2020.](https://drive.google.com/open?id=1Q39Z0SISh16Cs3AhAYlEMJPskMILBlVG)
   
