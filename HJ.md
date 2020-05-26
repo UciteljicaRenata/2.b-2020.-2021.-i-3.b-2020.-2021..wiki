@@ -42,6 +42,7 @@
 41. [Stvaralačko pisanje - RB - 20.05.2020.](https://drive.google.com/open?id=1iT_ZE19Bg6Audip89woUAKweAyRNgvz_)  
 42. [Budimo svjetionici - 21.05.2020.](https://drive.google.com/open?id=17fWeENVMwTT-cX8dqPGyRTqz4dIa-0ik)  
 43. [Sreća - 22.05.2020.](https://drive.google.com/open?id=1_IIQSwb9aR7lw27A7OhbnzLjO6uU_d0b)  
-44. [Tri boje - 25.05.2020.](https://drive.google.com/open?id=1XwbAp1st-AVTKl3tbBQx3t14IzwrW4Hz)
+44. [Tri boje - 25.05.2020.](https://drive.google.com/open?id=1XwbAp1st-AVTKl3tbBQx3t14IzwrW4Hz)  
+45. [Ponavljanje - 26.5.2020](https://drive.google.com/open?id=1wb9f3iAuW3__pxKtBE5b3A7LoZVYT10t)
 
 [LEKTIRA - Stanari u slonu - 29.05.2020.](https://drive.google.com/open?id=16ov2QBHl596cjnICQLvfTUtCgUNCm_EL)
