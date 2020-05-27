@@ -26,7 +26,7 @@ Sve emisije HRT 3 za 2. razred OŠ možete pogledati na HRTi (https://hrti.hrt.h
  [Izjava roditelja](https://drive.google.com/open?id=1Dg5nSxsx5Ss-YG4rgbDoC4QPHEfS7Lew)
 
 19. [25.svibnja 2020.](https://drive.google.com/open?id=1T9nwh2cCSq1qxj-ChtdicGrPGTm_73H7)
-20. 27.05,2020. - Majci bolesnog učenika poslani zadaci preko viber grupe.
+20. 27.05.2020. - Majci bolesnog učenika poslani zadaci preko viber grupe.
 
 
  
