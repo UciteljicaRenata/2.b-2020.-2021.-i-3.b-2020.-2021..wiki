@@ -15,7 +15,7 @@
 13. [Svi smo mi dio prirode - 20.05.2020.](https://drive.google.com/open?id=15qpug9enJTB9GyUTz6vPZo1-n5C3yNA8)  
 
 ** 3. razred **
-1. [Zajedno u trećem razredu - 07.09.2020.](https://drive.google.com/drive/folders/1wziuQQi8bw8otMHWrgDeqUHlsvjTq0aU)
+1. [Zajedno u trećem razredu - 07.09.2020.](https://drive.google.com/file/d/12O-MwfOnO5D89BLV3kcJMEwtcMYuPOcH/view?usp=sharing)
 
  
  
