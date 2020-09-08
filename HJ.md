@@ -45,4 +45,8 @@
 44. [Tri boje - 25.05.2020.](https://drive.google.com/open?id=1XwbAp1st-AVTKl3tbBQx3t14IzwrW4Hz)  
 45. [Ponavljanje - 26.5.2020](https://drive.google.com/open?id=1wb9f3iAuW3__pxKtBE5b3A7LoZVYT10t)
 
-[LEKTIRA - Stanari u slonu - 29.05.2020.](https://drive.google.com/open?id=16ov2QBHl596cjnICQLvfTUtCgUNCm_EL)
+[LEKTIRA - Stanari u slonu - 29.05.2020.](https://drive.google.com/open?id=16ov2QBHl596cjnICQLvfTUtCgUNCm_EL)  
+
+# 3.razred  
+
+[Stvaralačko pisanje - 08.09.2020.](https://drive.google.com/file/d/1Xl7OBSlW5PEO0xWBXbHsac1-C-PSCD7R/view?usp=sharing)
