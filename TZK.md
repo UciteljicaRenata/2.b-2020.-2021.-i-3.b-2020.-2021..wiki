@@ -27,4 +27,8 @@
 [14.05.2020.](https://drive.google.com/open?id=18TwVpXQTDxj1JqVF4-RorJF3RXyzThC4)  
 [18.05.2020.](https://drive.google.com/open?id=1DbMELzJusi0yvDcjvAA7WAcGVsWTKs3X)  
 [20.05.2020.](https://drive.google.com/open?id=1u9zAPkTboxjFk20MO22TTVgMZYhpsJA6)  
-[21.05.2020.](https://drive.google.com/open?id=1tS-gqbYx1Qf_OggqsbB-R9az_MEEjW_y)
+[21.05.2020.](https://drive.google.com/open?id=1tS-gqbYx1Qf_OggqsbB-R9az_MEEjW_y)  
+
+# 3. razred
+
+[08.09.2020.](https://drive.google.com/file/d/10sZmeQWvyuB4XLglPKlge4ljjBoXwf9A/view?usp=sharing)
