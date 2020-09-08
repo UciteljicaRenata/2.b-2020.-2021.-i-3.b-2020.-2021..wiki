@@ -15,7 +15,12 @@
 15. [Putujemo autobusom - 19.05.2020.](https://drive.google.com/open?id=1YTkPEcauCpRkuWBfQMiB0QQXiSYI7B5N)  
 16. [Putujemo vlakom - 22.05.2020.](https://drive.google.com/open?id=1QOJ-0V1-SqV6j7B0JwqNc-t-i6LqKwAv)  
 17. [Umna mapa - za lakše učenje - rok 22.05.2020.](https://drive.google.com/open?id=1Q39Z0SISh16Cs3AhAYlEMJPskMILBlVG)    
-18. [Putujemo zrakoplovom - 26.05.2020.](https://drive.google.com/open?id=19tMvyD6M7qo7uMCChK8iX25ILfEed__z)  
+18. [Putujemo zrakoplovom - 26.05.2020.](https://drive.google.com/open?id=19tMvyD6M7qo7uMCChK8iX25ILfEed__z)   
+
+
+# 3. razred  
+
+1. [Upoznavanje udžbenika i radne bilježnice "Istražujemo naš svijet3"](https://drive.google.com/file/d/1Wh_Ty5myxDc3xpVYdx9Mi_y2mftNiewt/view?usp=sharing) 
 
 
   
