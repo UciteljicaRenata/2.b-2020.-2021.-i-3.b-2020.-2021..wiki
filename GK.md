@@ -8,3 +8,7 @@
 8. [Ponavljanje - 05.05.2020.](https://drive.google.com/open?id=1UKcxOIbtT08MgxpWOrbDT5oPZL5eAvJE)  
 9. [Pismo majci - 12.05.2020.](https://drive.google.com/open?id=1kJTLGRnJMb55QrNy7m6AYF4KpOl2sN0u)  
 10. [Moj dom - 19.05.2020.](https://drive.google.com/open?id=1Scx4vvLlE0fi2piNuef_5JP0WHWqLrg9)
+
+# 3. razred
+
+1. [Ima jedan razred - 09.09.2020.](https://drive.google.com/file/d/17zs0O9DJbAVdukQAZwP4wrp2lEU7dn8o/view?usp=sharing)
