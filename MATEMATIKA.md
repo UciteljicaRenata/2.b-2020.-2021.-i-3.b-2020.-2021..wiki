@@ -43,4 +43,5 @@
 
 # 3. razred  
 
-[Ponovno zajedno - 08.09.2020.](https://drive.google.com/file/d/1fU0b2M3NwyEKN8P5F8gwt5TgKjrJ6ce0/view?usp=sharing)
+1. [Ponovno zajedno - 08.09.2020.](https://drive.google.com/file/d/1fU0b2M3NwyEKN8P5F8gwt5TgKjrJ6ce0/view?usp=sharing)  
+2. [Nazivi brojeva kod zbrajanja i oduzimanja - 09.09.2020](https://drive.google.com/file/d/18W2LcrFNx_j5m0r-kCDexCryWYh7WS6G/view?usp=sharing)  
