@@ -20,7 +20,8 @@
 
 # 3. razred  
 
-1. [Upoznavanje udžbenika i radne bilježnice "Istražujemo naš svijet3"](https://drive.google.com/file/d/1Wh_Ty5myxDc3xpVYdx9Mi_y2mftNiewt/view?usp=sharing) 
+1. [Upoznavanje udžbenika i radne bilježnice "Istražujemo naš svijet3"](https://drive.google.com/file/d/1Wh_Ty5myxDc3xpVYdx9Mi_y2mftNiewt/view?usp=sharing)
+2. [Što ćemo učiti u 3. razredu - 09.09.2020.](https://drive.google.com/file/d/1XCRkjn8uHAx5fEZ_0FAjxfIzfbCiWqx6/view?usp=sharing) 
 
 
   
