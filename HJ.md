@@ -50,4 +50,5 @@
 # 3.razred  
 
 1. [Stvaralačko pisanje - 08.09.2020.](https://drive.google.com/file/d/1Xl7OBSlW5PEO0xWBXbHsac1-C-PSCD7R/view?usp=sharing)  
-2. [Ljeto i školska godina - asocijacija - 09.09.2020.](https://drive.google.com/file/d/12UMNReyoMbB3eVnKfdnCjAbCxrdcDkQB/view?usp=sharing)
+2. [Ljeto i školska godina - asocijacija - 09.09.2020.](https://drive.google.com/file/d/12UMNReyoMbB3eVnKfdnCjAbCxrdcDkQB/view?usp=sharing)  
+3. [Poslije kiše dolazi sunce - 10.09.2020.](https://drive.google.com/file/d/1od0iPRo3HL9gQs0utngHpckipJn3Ybxk/view?usp=sharing)
