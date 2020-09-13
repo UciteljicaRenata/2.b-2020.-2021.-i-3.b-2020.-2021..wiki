@@ -11,4 +11,5 @@
 
 # 3. razred
 
-1. [Ima jedan razred - 09.09.2020.](https://drive.google.com/file/d/17zs0O9DJbAVdukQAZwP4wrp2lEU7dn8o/view?usp=sharing)
+1. [Ima jedan razred - 09.09.2020.](https://drive.google.com/file/d/17zs0O9DJbAVdukQAZwP4wrp2lEU7dn8o/view?usp=sharing)  
+2. [Smijeh nije grijeh - 14.09.2020.](https://drive.google.com/file/d/1giMNcTdLkJvzHqW4P-ay9b31OIKkekwE/view?usp=sharing)
