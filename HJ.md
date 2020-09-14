@@ -46,6 +46,7 @@
 45. [Ponavljanje - 26.5.2020](https://drive.google.com/open?id=1wb9f3iAuW3__pxKtBE5b3A7LoZVYT10t)
 
 [LEKTIRA - Stanari u slonu - 29.05.2020.](https://drive.google.com/open?id=16ov2QBHl596cjnICQLvfTUtCgUNCm_EL)  
+  
 
 # 3.razred  
 
@@ -53,4 +54,5 @@
 2. [Ljeto i školska godina - asocijacija - 09.09.2020.](https://drive.google.com/file/d/12UMNReyoMbB3eVnKfdnCjAbCxrdcDkQB/view?usp=sharing)  
 3. [Poslije kiše dolazi sunce - 10.09.2020.](https://drive.google.com/file/d/1od0iPRo3HL9gQs0utngHpckipJn3Ybxk/view?usp=sharing)  
 4. [Ponavljanje - 11.09.2020.](https://drive.google.com/file/d/1vGUSaajg9bo-MTY_yxvF2AeQAXRtrytK/view?usp=sharing)  
-5. [Iskoristi dan - 14.09.2020.](https://drive.google.com/file/d/1Xd8MCHHH28FG2FtGQc9yGxEmdsdFoPLa/view?usp=sharing)
+5. [Iskoristi dan - 14.09.2020.](https://drive.google.com/file/d/1Xd8MCHHH28FG2FtGQc9yGxEmdsdFoPLa/view?usp=sharing)  
+6. [Hoću znati - 15.09.2020.](https://drive.google.com/file/d/1yin7_L_Cb77NDJyJdmv7f60rszaWGe0l/view?usp=sharing)
