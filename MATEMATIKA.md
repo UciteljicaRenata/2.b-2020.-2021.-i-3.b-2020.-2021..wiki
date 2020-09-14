@@ -47,3 +47,4 @@
 2. [Nazivi brojeva kod zbrajanja i oduzimanja - 09.09.2020](https://drive.google.com/file/d/18W2LcrFNx_j5m0r-kCDexCryWYh7WS6G/view?usp=sharing)   
 3. [Zbrajanje i oduzimanje - ponavljanje - 11.09.2020.](https://drive.google.com/file/d/1JQ1y7dmQ2Q5ITzO1RAWWR-Gu3PJ_-thh/view?usp=sharing)  
 4. [Zbrajanje i oduzimanje - ponavljanje - 14.09.2020.](https://drive.google.com/file/d/1ZJKH-tbfyYuFVKRUt6r9ZtIdK9hUb1f8/view?usp=sharing)  
+4. [Množenje i dijeljenje - ponavljanje - 15.09.2020.](https://drive.google.com/file/d/19AIuBvEIlJo6lcoZWLfzguRTSKQpYc8G/view?usp=sharing)  
