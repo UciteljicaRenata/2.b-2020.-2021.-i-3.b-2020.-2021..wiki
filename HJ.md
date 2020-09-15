@@ -56,4 +56,5 @@
 4. [Ponavljanje - 11.09.2020.](https://drive.google.com/file/d/1vGUSaajg9bo-MTY_yxvF2AeQAXRtrytK/view?usp=sharing)  
 5. [Iskoristi dan - 14.09.2020.](https://drive.google.com/file/d/1Xd8MCHHH28FG2FtGQc9yGxEmdsdFoPLa/view?usp=sharing)  
 6. [Hoću znati - 15.09.2020.](https://drive.google.com/file/d/1yin7_L_Cb77NDJyJdmv7f60rszaWGe0l/view?usp=sharing)  
-7. [Ponavljanje jezičnih sadržaja - 16.09.2020.](https://drive.google.com/file/d/1iVb-B1QDiMxN1R7Ubtf9HCaaeD8XEnMm/view?usp=sharing)
+7. [Ponavljanje jezičnih sadržaja - 16.09.2020.](https://drive.google.com/file/d/1iVb-B1QDiMxN1R7Ubtf9HCaaeD8XEnMm/view?usp=sharing)  
+8. [Ponavljanje jezičnih sadržaja - 16.09.2020. Umjesto SR](https://drive.google.com/file/d/1OQtcqDz8SZeSMTimpMTiFUlYq_LE04ML/view?usp=sharing)
