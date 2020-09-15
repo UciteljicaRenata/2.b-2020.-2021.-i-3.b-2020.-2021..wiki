@@ -20,4 +20,8 @@ Ovo je smo za one koji to žele: (https://drive.google.com/open?id=18EFQBcg1Ob_f
 ### 13.05.2020. - Draga djeco, u nedjelju je bio Majcin dan. Koji je za nas uvijek vazan, svaki dan. Ovaj tjedan procitajte si str.73. U biljeznicu nacrtajte najljepsi cvijet, u svaku laticu napisite poruku mami. Kad ste gotovi predajte mami na potpis uz veliki zagrljaj. Taj cvijet mi nemorate poslati. Molite i pjevajte.. ☺ 🙏  
 ###  18.05.2020. - Imate za ovaj tjedan video za Dan obitelji https://youtu.be/tYWoWLLbcFU  Budite mi nasuperastije sretni. Ništa mi ne morate poslati. uč. Sandra
 ### 26.05.2020.  Djeco, ovaj tjedan si riješite radnu na str 48. i 49. Molite i pjevajte. :)
-### 04.06.2020. Draga djeco, ovaj tjedan riješite radnu na 51. str. Molite i pjevajte. :)
+### 04.06.2020. Draga djeco, ovaj tjedan riješite radnu na 51. str. Molite i pjevajte. :)  
+ 
+
+# 3. razred - učiteljica Štefanija Rušec
+(https://sites.google.com/view/katoliki-vjeronauk-2-o-varadin/3-razred)
