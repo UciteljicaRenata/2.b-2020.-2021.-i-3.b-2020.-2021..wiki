@@ -24,4 +24,4 @@ Ovo je smo za one koji to žele: (https://drive.google.com/open?id=18EFQBcg1Ob_f
  
 
 # 3. razred - učiteljica Štefanija Rušec
-(https://sites.google.com/view/katoliki-vjeronauk-2-o-varadin/3-razred)
+https://sites.google.com/view/katoliki-vjeronauk-2-o-varadin/3-razred
