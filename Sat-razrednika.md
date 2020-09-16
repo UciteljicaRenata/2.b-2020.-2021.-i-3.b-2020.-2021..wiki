@@ -16,8 +16,8 @@
 
 ** 3. razred **
 1. [Zajedno u trećem razredu - 07.09.2020.](https://drive.google.com/file/d/12O-MwfOnO5D89BLV3kcJMEwtcMYuPOcH/view?usp=sharing)  
-2. [Kućni red škole - sve je poslano u prvom satu]   
-3. [Naša razredna pravila - poslano u prvom satu]
+2. Kućni red škole - sve je poslano u prvom satu   
+3. Naša razredna pravila - poslano u prvom satu
 
  
  
