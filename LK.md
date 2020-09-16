@@ -10,4 +10,5 @@
 
 # 3. razred  
 
-1. [Ornament - pastel -10.09.2020.](https://drive.google.com/file/d/1YTXD0P7W99JFtqrOHdCQg84O0P8A5YSB/view?usp=sharing)
+1. [Ornament - pastel -10.09.2020.](https://drive.google.com/file/d/1YTXD0P7W99JFtqrOHdCQg84O0P8A5YSB/view?usp=sharing)  
+2. [Kontrast šareno- nešareno - 17.09.2020.](https://drive.google.com/file/d/1xDUpR6Ig943iVCwYz3sLpWbLVJ96tg13/view?usp=sharing)
