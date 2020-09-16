@@ -35,4 +35,5 @@
 2. [09.09.2020.](https://drive.google.com/file/d/1uNUOto5Pv2D37CI_PZdzVzmFmA2JeFXV/view?usp=sharing)  
 3. [10.09.2020.](https://drive.google.com/file/d/1TxVeOgqwB_b88VoiRIe68F2yaR6XQuGS/view?usp=sharing)  
 4. [15.09.2020.](https://drive.google.com/file/d/1l-SmZDM-OA27REB8kTJMRTDxSJwB3LwM/view?usp=sharing)
-5. [16.09.2020.](https://drive.google.com/file/d/1ng56kLd2syg3MkhRyZJ8kOvLr5h52Bik/view?usp=sharing)
+5. [16.09.2020.](https://drive.google.com/file/d/1ng56kLd2syg3MkhRyZJ8kOvLr5h52Bik/view?usp=sharing)  
+6. [17.09.2020.](https://drive.google.com/file/d/1xDUpR6Ig943iVCwYz3sLpWbLVJ96tg13/view?usp=sharing)
