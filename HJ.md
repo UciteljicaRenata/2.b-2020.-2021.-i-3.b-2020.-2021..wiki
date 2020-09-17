@@ -58,4 +58,5 @@
 6. [Hoću znati - 15.09.2020.](https://drive.google.com/file/d/1yin7_L_Cb77NDJyJdmv7f60rszaWGe0l/view?usp=sharing)  
 7. [Ponavljanje jezičnih sadržaja - 16.09.2020.](https://drive.google.com/file/d/1iVb-B1QDiMxN1R7Ubtf9HCaaeD8XEnMm/view?usp=sharing)  
 8. [Ponavljanje jezičnih sadržaja - 16.09.2020. Umjesto SR](https://drive.google.com/file/d/1OQtcqDz8SZeSMTimpMTiFUlYq_LE04ML/view?usp=sharing)  
-9. [Izražajno čitanje - javni nastup - 17.09.2020.](https://drive.google.com/file/d/1kjZByC9LOZzhPBwcCpYqtbLD8uN1ijDV/view?usp=sharing)
+9. [Izražajno čitanje - javni nastup - 17.09.2020.](https://drive.google.com/file/d/1kjZByC9LOZzhPBwcCpYqtbLD8uN1ijDV/view?usp=sharing)  
+10.[Ponavljanje - 18.09.2020.](https://drive.google.com/file/d/1RvUxKM397LXqKPgI5-jzbl82VrLE3sJF/view?usp=sharing)
