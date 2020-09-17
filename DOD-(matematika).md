@@ -11,6 +11,7 @@
 
 # 3.razred  
 
-1. [listić  1    14.09.2020.](https://drive.google.com/file/d/1gmO42jN8OUlRmQ0LPwr9B_9Wv0a9JfkR/view?usp=sharing)
+1. [listić  1    14.09.2020.](https://drive.google.com/file/d/1gmO42jN8OUlRmQ0LPwr9B_9Wv0a9JfkR/view?usp=sharing)  
+2. [listić 2    18.09.2020.](https://drive.google.com/file/d/1mJQv1bv92r8JbKkSZaEdIpUeBqLqWKUL/view?usp=sharing)
  
 
