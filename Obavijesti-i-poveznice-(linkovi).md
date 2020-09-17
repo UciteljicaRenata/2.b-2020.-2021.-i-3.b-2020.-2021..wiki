@@ -31,5 +31,6 @@ Sve emisije HRT 3 za 2. razred OŠ možete pogledati na HRTi (https://hrti.hrt.h
 
 # 3. razred
 
-Učenici su u mogućnosti prisustvovati online INA knjižničarskoj grupi na poveznici: https://sites.google.com/view/knjiznicari/ 
+1. Učenici su u mogućnosti prisustvovati online INA knjižničarskoj grupi na poveznici: https://sites.google.com/view/knjiznicari/
+2. Upute HZJZ -  https://www.hzjz.hr/wp-content/uploads/2020/03/Upute_vrtici_i_skole_24_08_2020_HZJZ-1.pdf 
 
