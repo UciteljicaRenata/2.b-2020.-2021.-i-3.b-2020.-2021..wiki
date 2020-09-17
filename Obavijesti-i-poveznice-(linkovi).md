@@ -12,7 +12,11 @@ Sve emisije HRT 3 za 2. razred OŠ možete pogledati na HRTi (https://hrti.hrt.h
 [PSIHOLOGINJA preporuča 2 - 01.04.2020.](drive.google.com/open?id=1Lb_FwfoIDUIg0KepwX-RO6AR58lD2kI4)      
 [PSIHOLOGINJA preporuča 3 - 01.04.2020.](https://drive.google.com/open?id=1YOe5GqRhVM_XEJmYh0JtmEyHh6R3i8Jm) 
 9. [Matific](https://www.matific.com/hr/hr/login-page/)  
-10. Podsjećam da proljetni praznici traju od petka, 10.04.2020. do Uskrsnog ponedjeljka 13.04.2020. Nastava na daljinu počinje 14.04.2020. 
+10. Podsjećam da proljetni praznici traju od petka, 10.04.2020. do Uskrsnog ponedjeljka 13.04.2020. Nastava na daljinu počinje 14.04.2020.   
+
+
+# 3. razred
+Učenici su u mogućnosti prisustvovati online INA knjižničarskoj grupi na poveznici: https://sites.google.com/view/knjiznicari/ 
  
 11. [Anketa - 07.04.2020.](http://bit.ly/AnketaRnUcenici)  
 12. [Gllugl - virtualna scena](https://gllugl.hr/virtualna-scena/)  
