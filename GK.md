@@ -13,4 +13,5 @@
 
 1. [Ima jedan razred - 09.09.2020.](https://drive.google.com/file/d/17zs0O9DJbAVdukQAZwP4wrp2lEU7dn8o/view?usp=sharing)  
 2. [Smijeh nije grijeh - 14.09.2020.](https://drive.google.com/file/d/1giMNcTdLkJvzHqW4P-ay9b31OIKkekwE/view?usp=sharing)  
-3. [Šaputanje - 21.09.2020.](https://drive.google.com/file/d/1JKyjYPX-tVISoQ4choxwE6IxRXLIDTKX/view?usp=sharing)
+3. [Šaputanje - 21.09.2020.](https://drive.google.com/file/d/1JKyjYPX-tVISoQ4choxwE6IxRXLIDTKX/view?usp=sharing)  
+4. [Na farmi - 28.09.2020.](https://www.e-sfera.hr/dodatni-digitalni-sadrzaji/aaee17ea-b90f-472a-8847-d10938223ab8/)
