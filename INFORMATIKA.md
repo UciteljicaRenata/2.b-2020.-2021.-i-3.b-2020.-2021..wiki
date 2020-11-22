@@ -1,1 +1,1 @@
-https://l.facebook.com/l.php?u=https%3A%2F%2Fsites.google.com%2Fview%2Fiiosvz-informatika%2F3b%3Ffbclid%3DIwAR122__44ongfBP7zvTgKutpEX-6JMfNrWC75ocR42_0ivXsjh4U3VUKrfQ&h=AT048UV2pG2xG1-J8zg20OLjnMmpMyr8sNJe1EIoVKh3Zq1cw4E-9h5V8xk3-B5CJcBSEaeb5Gg5WSzUl6RpQISrJgeQpLvlZlTlLbFYnqVDaFFEOHb_jqzgzxkteT8UjtU
+https://sites.google.com/view/iiosvz-informatika/informatika
