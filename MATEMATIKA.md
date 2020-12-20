@@ -49,4 +49,5 @@
 4. [Zbrajanje i oduzimanje - ponavljanje - 14.09.2020.](https://drive.google.com/file/d/1ZJKH-tbfyYuFVKRUt6r9ZtIdK9hUb1f8/view?usp=sharing)  
 5. [Množenje i dijeljenje - ponavljanje - 15.09.2020.](https://drive.google.com/file/d/19AIuBvEIlJo6lcoZWLfzguRTSKQpYc8G/view?usp=sharing)  
 6. [Množenje i dijeljenje - ponavljanje - 16.09.2020.](https://drive.google.com/file/d/1pmaU6uPHhwA1dBnEMRFIgdlbIQaqw3Dr/view?usp=sharing)  
-7. [Ponavljanje - 18.09.2020.](https://drive.google.com/file/d/1mJQv1bv92r8JbKkSZaEdIpUeBqLqWKUL/view?usp=sharing)  
+7. [Ponavljanje - 18.09.2020.](https://drive.google.com/file/d/1mJQv1bv92r8JbKkSZaEdIpUeBqLqWKUL/view?usp=sharing) 
+8. [Ponavljanje - 21.12.2020.](https://drive.google.com/file/d/1-KfH0RD9QVgHGULafye2DsGJhL1Uv0g_/view?usp=sharing) 
