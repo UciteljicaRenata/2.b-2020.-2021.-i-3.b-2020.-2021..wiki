@@ -23,7 +23,8 @@
 1. [Upoznavanje udžbenika i radne bilježnice "Istražujemo naš svijet3"](https://drive.google.com/file/d/1Wh_Ty5myxDc3xpVYdx9Mi_y2mftNiewt/view?usp=sharing)
 2. [Što ćemo učiti u 3. razredu - 09.09.2020.](https://drive.google.com/file/d/1XCRkjn8uHAx5fEZ_0FAjxfIzfbCiWqx6/view?usp=sharing)  
 3. [Stajalište i obzor - 15.09.2020.](https://drive.google.com/file/d/1hlz0v77-FJm7x6Vw5Q93iJtOf082Mmd2/view?usp=sharing)  
-4. [Stajalište i obzor - 16.09.2020.- ponavljanje](https://drive.google.com/file/d/1z4fggvt2uW4QWI1BdeT_AQTCxFHpYm01/view?usp=sharing) 
+4. [Stajalište i obzor - 16.09.2020.- ponavljanje](https://drive.google.com/file/d/1z4fggvt2uW4QWI1BdeT_AQTCxFHpYm01/view?usp=sharing)
+5. [Istraži - udžbenik - 21.12.2020.](https://drive.google.com/file/d/1VaiAUy3eJ10EJHvRFL8DJ8lUcTY9dgQW/view?usp=sharing) 
 
 
   
