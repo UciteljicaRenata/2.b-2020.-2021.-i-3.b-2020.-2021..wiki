@@ -61,3 +61,4 @@
 9. [Izražajno čitanje - javni nastup - 17.09.2020.](https://drive.google.com/file/d/1kjZByC9LOZzhPBwcCpYqtbLD8uN1ijDV/view?usp=sharing)  
 10. [Ponavljanje - 18.09.2020.](https://drive.google.com/file/d/1RvUxKM397LXqKPgI5-jzbl82VrLE3sJF/view?usp=sharing)
 11. [Sanja Pribić: Sanjin Božić - 21.12.2020.](https://drive.google.com/file/d/1FDu2mBhm8mIaaQFuufP-9sM7NW-ctGez/view?usp=sharing)
+12. [Medijska kultura - 22.12.2020. i 23.12.2020.](https://drive.google.com/file/d/1oo7QtGeWpPGzmaxDsfPd5UlMW6lPOfVT/view?usp=sharing)
