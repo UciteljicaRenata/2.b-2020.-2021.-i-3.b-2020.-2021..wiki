@@ -52,3 +52,4 @@
 7. [Ponavljanje - 18.09.2020.](https://drive.google.com/file/d/1mJQv1bv92r8JbKkSZaEdIpUeBqLqWKUL/view?usp=sharing) 
 8. [Ponavljanje - 21.12.2020.](https://drive.google.com/file/d/1L4ByE0CjDug4Bdj6fP12wl7zLfLjOzvk/view?usp=sharing)
 9. [Tablica množenja - 22.12.2020.](https://drive.google.com/file/d/15M9gPHgCsYEkdjjrEyfkH6ALoEMjjLpE/view?usp=sharing)
+10. [Tablica dijeljenja - 23.12.2020.](https://drive.google.com/file/d/1ZTwbBoPKr6TsGOtnEi5ZkGLJi0XTbEqd/view?usp=sharing)
