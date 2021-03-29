@@ -25,6 +25,7 @@
 3. [Stajalište i obzor - 15.09.2020.](https://drive.google.com/file/d/1hlz0v77-FJm7x6Vw5Q93iJtOf082Mmd2/view?usp=sharing)  
 4. [Stajalište i obzor - 16.09.2020.- ponavljanje](https://drive.google.com/file/d/1z4fggvt2uW4QWI1BdeT_AQTCxFHpYm01/view?usp=sharing)
 5. [Istraži - udžbenik - 21.12.2020.](https://drive.google.com/file/d/1VaiAUy3eJ10EJHvRFL8DJ8lUcTY9dgQW/view?usp=sharing) 
+6. [Građa biljke - 29.3.2021.](https://drive.google.com/file/d/11pvsF8x-LQTEcJmTty8t0nMyqu1LMjNZ/view?usp=sharing)
 
 
   
