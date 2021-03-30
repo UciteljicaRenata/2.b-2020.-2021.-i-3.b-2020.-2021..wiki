@@ -15,7 +15,8 @@
 15. [Tratinčice - 9.4.2020.](https://drive.google.com/open?id=16FAMcOoTTxO1fi9gx9_bIvL7U0h2ofvr)  
 16. [B.Hribar: Grozno - 14.4.2020.](https://drive.google.com/open?id=1xcXa4tTMg8yO07729Y96dWDzxupDYZ22)  
 16. [N. Iveljić: Jabuka u cvatu - 15.04.2020.](https://drive.google.com/open?id=17CK6a9Is2KcsL5j4oVGczXWKNy1_y2AI)  
-17. [Znatiželjni mrav - 16.4.2020.](https://drive.google.com/open?id=1HVdhXzq105fO539kHrtNPdBgI4zeyTxm)  
+17. [Znatiželjni mrav - 16.4.2020.](https://drive.google.com/open?id=1HVdhXzq105fO539kHrtNPdBgI4zeyTxm)
+  
 18. [ZOO pitalice - 17.4.2020.](https://drive.google.com/open?id=18hINAg7-VZSRK9Ey5pXHTeEBpJMH5Rbr)  
 19. [Opis predmeta - 18.4.2020.](https://drive.google.com/open?id=144vpbM5SQkCUudlPDlamtkHiIVT6Agk6)  
 20. [Opis predmeta - vježba - 20.04.2020.](https://drive.google.com/open?id=1IpxSBoSQWQazkbHN1xrVjouR5bbDMMWd)  
@@ -63,3 +64,4 @@
 11. [Sanja Pribić: Sanjin Božić - 21.12.2020.](https://drive.google.com/file/d/1FDu2mBhm8mIaaQFuufP-9sM7NW-ctGez/view?usp=sharing)
 12. i 13.  [Medijska kultura - 22.12.2020. i 23.12.2020.](https://drive.google.com/file/d/1oo7QtGeWpPGzmaxDsfPd5UlMW6lPOfVT/view?usp=sharing)
 14. [Zlatna jabuka - 29.03.2021.](https://drive.google.com/file/d/1opRCpjlVweV2jFIPRAaoQJ6xvFSaRTHf/view?usp=sharing)
+15. [Mediji - 30.03.2021.](https://drive.google.com/file/d/1CxXjpCHeaShEJE6TrRmyeA5FaVAUHyUi/view?usp=sharing)
