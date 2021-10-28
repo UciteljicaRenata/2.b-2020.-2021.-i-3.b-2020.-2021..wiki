@@ -12,3 +12,7 @@
 
 1. [Ornament - pastel -10.09.2020.](https://drive.google.com/file/d/1YTXD0P7W99JFtqrOHdCQg84O0P8A5YSB/view?usp=sharing)  
 2. [Kontrast šareno- nešareno - tempera - 17.09.2020.](https://drive.google.com/file/d/1rkW2NbyKFlB1YSC0sAPdVuwCzXv55jDv/view?usp=sharing)
+
+# 4. razred
+
+1. [Jesen - likovna tehnika po izboru - 28.10.2021.](https://docs.google.com/document/d/10yh7NHszCVspAIuExYDx_VrrnfZHcCGy/edit?usp=sharing&ouid=104473543540476953525&rtpof=true&sd=true)
