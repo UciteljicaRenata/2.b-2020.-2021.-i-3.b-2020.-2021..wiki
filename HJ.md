@@ -70,3 +70,4 @@
 # 4. razred
 
 1. [S mog prozora - 27.10.2021.](https://docs.google.com/document/d/1jX6jFmADr74GAGdmTrOTcVAQUzgMqF95/edit?usp=sharing&ouid=104473543540476953525&rtpof=true&sd=true)
+2. [Ono što svi znaju - 28.10.2021.](https://docs.google.com/document/d/1IAayr9r-3dgvMZi-GmBSAo_hyxUdF3Dy/edit?usp=sharing&ouid=104473543540476953525&rtpof=true&sd=true)
