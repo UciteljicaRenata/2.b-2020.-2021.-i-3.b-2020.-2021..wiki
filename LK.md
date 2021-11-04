@@ -16,3 +16,4 @@
 # 4. razred
 
 1. [Jesen - likovna tehnika po izboru - 28.10.2021.](https://docs.google.com/document/d/10yh7NHszCVspAIuExYDx_VrrnfZHcCGy/edit?usp=sharing&ouid=104473543540476953525&rtpof=true&sd=true)
+2. [Vučedolska golubica - 4.11.2021.](https://docs.google.com/document/d/1M09sUfpjL9dZMC6ev5JnFeLPALI3qUAc/edit?usp=sharing&ouid=104473543540476953525&rtpof=true&sd=true)
