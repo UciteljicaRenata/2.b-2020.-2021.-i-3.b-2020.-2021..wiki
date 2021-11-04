@@ -62,3 +62,4 @@
 2. [Prikupljanje, razvrstavanje i prikazivanje podataka - 28.10. 2021.](https://docs.google.com/document/d/1-klQycuWC56P1BwCo6XWWKx1YL3TL5vo/edit?usp=sharing&ouid=104473543540476953525&rtpof=true&sd=true)
 3. [ Pisano zbrajanje četveroznamenkastih brojeva - 29.10.2021.](https://docs.google.com/document/d/1b2C3_6_TsdxRYkWUokK0JgdGX5CGp5V9/edit?usp=sharing&ouid=104473543540476953525&rtpof=true&sd=true)
 4. [Pisano zbrajanje četveroznamenkastih brojeva - 4.11.2021.](https://docs.google.com/document/d/1t9-oAn00vhhofjMdu8_qtTPR8cV0u-uj/edit?usp=sharing&ouid=104473543540476953525&rtpof=true&sd=true)
+5. [Pisano zbrajanje četveroznamenkastih brojeva - 5.11.2021.](https://docs.google.com/document/d/1a3KqG9Bd5ZbS3-FWhtyAojzogc2d9edU/edit?usp=sharing&ouid=104473543540476953525&rtpof=true&sd=true)
