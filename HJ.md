@@ -74,3 +74,4 @@
 3. [Moj djed - 29.10.2021.](https://docs.google.com/document/d/15ou6vr6UCyY7xlBwLZT5e9zVS4zcFZG0/edit?usp=sharing&ouid=104473543540476953525&rtpof=true&sd=true)
 4. [Ono što svi znaju - 4.11.2021.](https://docs.google.com/document/d/1vfhsxZq8yPzPkIrlDe_AzJE8N9DNIwCu/edit?usp=sharing&ouid=104473543540476953525&rtpof=true&sd=true)
 5. [Lejla iz e- maila - 5.11.2021.](https://docs.google.com/document/d/1geju9SRjvoLqQYMjHLFgtUwMlQ2tK5Ja/edit?usp=sharing&ouid=104473543540476953525&rtpof=true&sd=true)
+6. [Lejla iz e- maila - 8.11.2021.](https://docs.google.com/document/d/1baSPuS5P0zbcPDin3YZmuRWQRxCxl_5y/edit?usp=sharing&ouid=104473543540476953525&rtpof=true&sd=true)
