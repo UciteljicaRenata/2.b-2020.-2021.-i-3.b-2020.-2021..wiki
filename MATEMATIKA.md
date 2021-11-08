@@ -63,3 +63,4 @@
 3. [ Pisano zbrajanje četveroznamenkastih brojeva - 29.10.2021.](https://docs.google.com/document/d/1b2C3_6_TsdxRYkWUokK0JgdGX5CGp5V9/edit?usp=sharing&ouid=104473543540476953525&rtpof=true&sd=true)
 4. [Pisano zbrajanje četveroznamenkastih brojeva - 4.11.2021.](https://docs.google.com/document/d/1t9-oAn00vhhofjMdu8_qtTPR8cV0u-uj/edit?usp=sharing&ouid=104473543540476953525&rtpof=true&sd=true)
 5. [Pisano zbrajanje četveroznamenkastih brojeva - 5.11.2021.](https://docs.google.com/document/d/1a3KqG9Bd5ZbS3-FWhtyAojzogc2d9edU/edit?usp=sharing&ouid=104473543540476953525&rtpof=true&sd=true)
+6. [Pisano zbrajanje peteroznamenkastih brojeva   - 8.11.2021.](https://docs.google.com/document/d/1zlF-TSIXYLgDrAH871W9ELU1QzhxTJt5/edit?usp=sharing&ouid=104473543540476953525&rtpof=true&sd=true)
