@@ -18,3 +18,7 @@
 5. [Sretan Božić - 23.12.2020.](https://drive.google.com/file/d/1-YHm7EI812I91nm-nl3v6VA-qX744LhD/view?usp=sharing)
 6. [Pada snijeg, Zima - 20.01.2021.](https://drive.google.com/file/d/1nGbSMFvGEuB5YKgqyKvyml7Pzynnz0hr/view?usp=sharing)
 7. [Čežnja za proljećem - 31.3.2021.](https://drive.google.com/file/d/1DKGwz-mGGiW0cmDSFO2wK3EXPcSG5dEE/view?usp=sharing)
+
+# 4. razred
+
+1. [8.11.2021.](https://docs.google.com/document/d/175x1c23B9tZ90PHwvyKAzxTizo469cry/edit?usp=sharing&ouid=104473543540476953525&rtpof=true&sd=true)
