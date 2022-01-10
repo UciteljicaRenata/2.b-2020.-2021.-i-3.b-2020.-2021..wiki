@@ -76,3 +76,4 @@
 5. [Lejla iz e- maila - 5.11.2021.](https://docs.google.com/document/d/1geju9SRjvoLqQYMjHLFgtUwMlQ2tK5Ja/edit?usp=sharing&ouid=104473543540476953525&rtpof=true&sd=true)
 6. [Lejla iz e- maila - 8.11.2021.](https://docs.google.com/document/d/1baSPuS5P0zbcPDin3YZmuRWQRxCxl_5y/edit?usp=sharing&ouid=104473543540476953525&rtpof=true&sd=true)
 7. [Kako komunicirati putem aplikacije ZOOM - 9.11.2021.](https://docs.google.com/document/d/1MMkqJEVifMzUHDcU05SMMmqHYAh5ps5z/edit?usp=sharing&ouid=104473543540476953525&rtpof=true&sd=true)
+8. [S. Femenić: Zimska noć - 10.01.2022.](https://docs.google.com/document/d/1O3NqM_FSgNERE-loLPaFLZJNQciPzCtr/edit?usp=sharing&ouid=104473543540476953525&rtpof=true&sd=true)
